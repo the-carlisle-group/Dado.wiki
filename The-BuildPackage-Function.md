@@ -12,7 +12,7 @@ BuildPackage saves the workspace with the specified latent expression, immediate
 
 Is is assumed that at the moment of execution of BuildPackage, the current workspace contains all of the Acre projects, open or loaded, that are needed. In simple cases, BuildPackage may be run directly from your primary APL session. However, it is more likely that you will want to run BuildPackage from another process to ensure a clean workspace. Furthermore, you will probably want to cover BuildPackage with a function in order to delete Test namespaces, etc. 
 
-
-
+## Additional Folder and Files
+Most projects require resources in addition to the APL code, including dlls, images, etc. These files are part of the project folder. Thus, for each project in the package, a project folder is created under the package folder. These folders are populated with a select set of files and folder from the original projects. For example, there is no need to include the APLSource subfolder, or the .acre or .git folders, etc. 
 
 
