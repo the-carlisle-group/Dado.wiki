@@ -8,7 +8,7 @@ The package folder has the same leaf node name as the project folder. For exampl
 The left argument to BuildPackage is a latent expression. It defaults to an empty string.
 
 ## Creating the Package Workspace
-BuildPackage saves the workspace with the specific latent expression, immediately under the package folder, using the same name. Thus, in the case of Rumba is saves c:/.../Rumba/.acre/Rumba/Rumba.dws.
+BuildPackage saves the workspace with the specified latent expression, immediately under the package folder, using the same name. Thus, in the case of Rumba is saves c:/.../Rumba/.acre/Rumba/Rumba.dws.
 
 Is is assumed that at the moment of execution of BuildPackage, the current workspace contains all of the Acre projects, open or loaded, that are needed. In simple cases, BuildPackage may be run directly from your primary APL session. However, it is more likely that you will want to run BuildPackage from another process to ensure a clean workspace. Furthermore, you will probably want to cover BuildPackage with a function in order to delete Test namespaces, etc. 
 
