@@ -1,2 +1,2 @@
-This is an exploratory project.
+See the wiki pages at right...
 
