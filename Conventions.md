@@ -11,7 +11,7 @@ All projects are stored under a common folder, grouped by company or author. Thi
 /Projects/PhilLast/DateAndTime
 ~~~
 
-Projects are loaded into a corresponding namespace. The above projects are loaded as:
+Projects are loaded into a corresponding namespaces. The above projects are loaded as:
 
 ~~~
 #.CarlisleGroup.FlipDB
