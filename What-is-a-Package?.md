@@ -6,3 +6,15 @@ A package is similar to a project. The differences are:
 1. A package contains a workspace named APLSource.dws while a project contains a folder APLSource of text files.
 
 2. The code in the package is stripped of all unnecessary items   
+
+## New Configuration Parameters
+
+A package is like a stripped down project; it inlcudes only the APL code and ancillary files needed for production or run-time.
+
+The **PackageFolders** parameter specifies a list of one or more top-level files or folders in the project folder that should be included in the package. If blank or not defined, no files or folders are included.
+
+The **PackageSpaces** parameter specifies a list of one or more top-level namespaces that should be included in the package. In practice, all namespaces not listed here are removed in the package. This means that all other items in the project root like functions, variables, etc., are included. If blank or not defined, no namespaces are included. 
+
+
+
+ 
