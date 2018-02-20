@@ -1,17 +1,8 @@
-A package is a folder that contains a workspace containing APL code and ancillary files for the project.
+A package is the vehicle for distributing your project to other APL programmers (or to yourself), so they can use and embed it in their packages or applications. A package is a stripped down version of the project, with all unnecessary code and files removed, and the source code pre-fixed in a workspace, rather than provided in folders and text files. 
 
-
-A package is similar to a project. The differences are:
-
-1. A package contains a workspace named APLSource.dws while a project contains a folder APLSource of text files.
-
-2. The code in the package is stripped of all unnecessary items
-
-3. Only folders and files needed runtime are included in a package.   
+A programmer uses a package by running the LoadPackage function on the package folder. 
 
 ## New Configuration Parameters
-
-A package is like a stripped down project; it includes only the APL code and ancillary files needed for production or run-time.
 
 In order to build a package from a project, we need to know what APL code and what resources are needed for runtime. Thus we need two parameters in the **acreconfig.txt** file: 
 
