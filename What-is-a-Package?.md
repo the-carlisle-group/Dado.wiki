@@ -11,6 +11,8 @@ A package is similar to a project. The differences are:
 
 A package is like a stripped down project; it inlcudes only the APL code and ancillary files needed for production or run-time.
 
+In order to build a package from a project, we need to know what APL code and what resources are needed for runtime. 
+
 The **RuntimeFolders** parameter specifies a list of one or more top-level files or folders in the project folder that should be included in the package. If blank or not defined, no files or folders are included.
 
 The **RuntimeSpaces** parameter specifies a list of one or more top-level namespaces that should be included in the package. In practice, all namespaces not listed here are removed in the package. This means that all other items in the project root like functions, variables, etc., are included. If blank or not defined, no namespaces are included. 
