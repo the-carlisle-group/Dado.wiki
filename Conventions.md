@@ -1,4 +1,4 @@
-AcreTools uses **convention over configuration**.
+AcreTools uses **convention over configuration**, where possible, sometimes allowing a little configuration within some convention, to keep things simple.
 
 All projects are stored under a common folder, grouped by company or author. This is effectively grouped by the GitHub account. For example: 
 
