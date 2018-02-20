@@ -1,3 +1,9 @@
+~~~
+Z ← BuildPackage X
+~~~
+
+X is a project space or project folder. Z is O.
+
 The **BuildPackage** function takes a project space as its right argument, and builds a package folder.
 The package folder is created under the **dist** folder of the project, which should be listed in the .gitignore file.
 
