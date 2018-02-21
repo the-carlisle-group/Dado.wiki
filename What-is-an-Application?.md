@@ -16,15 +16,15 @@ An installed Windows application, for example, might look like this:
 
 ~~~
 c:\ProgramFiles\CarlisleGroup\FlipDB Desktop\Packages\app.dws
-                                                     \CarlisleGroup\FlipDBDesktop
-                                                     \CarlisleGroup\FlipDB
-                                                     \CarlisleGroup\Rumba
-                                                     \APLTeam\MarkAPL
-                                                     \Dyalog\DFNS
-                                            \System\dyalogrt.ext
+                                            \   "    \CarlisleGroup\FlipDBDesktop
+                                            \   "    \CarlisleGroup\FlipDB
+                                            \   "    \CarlisleGroup\Rumba
+                                            \   "    \APLTeam\MarkAPL
+                                            \   "    \Dyalog\DFNS
+                                            \System\dyalogrt.exe
                                             \System\bridge150-64_unicode.dll
 
 ~~~
 
-In this case, the Packages folder is the Acre application folder. This structure is defined by Acre. The surrounding enviroment, the dyalog system files, all of this is outside the scope of Acre packages and and Acre application. (Note that storing, managing and tracking all the functions and files that create a windows app, for example, are just code and files handled  by Acre and Git or your SCM of choice in the normal course. It is simply that Acre does not dictate the structure of anything except the packages folder.)
+In this case, the Packages folder is the Acre application folder. This structure is defined by Acre. The surrounding enviroment, the dyalog system files, all of this is outside the scope of Acre packages and and Acre application. (Note that storing, managing and tracking all the functions and files that create a windows app, for example, are just code and files handled by Acre and Git or your SCM of choice in the normal course. It is simply that Acre does not dictate the structure of anything except the packages folder.)
 
