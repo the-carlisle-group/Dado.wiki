@@ -2,7 +2,7 @@ A package is the vehicle for distributing your project to other APL programmers 
 
 A programmer uses a package by running the LoadPackage function on the package folder. 
 
-## New Configuration Parameters
+## Package Configuration Parameters
 
 In order to build a package from a project, we need to know what APL code and what resources are needed for runtime. Thus we need two parameters in the **acreconfig.txt** file: 
 
