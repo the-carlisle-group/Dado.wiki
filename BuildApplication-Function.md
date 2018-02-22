@@ -6,7 +6,7 @@ X is a project space or project folder. Z is 0.
 
 The BuildApplication function builds an application folder. The application folder is created under the **dist/Application** of the project. 
 
-It does this in a separate process using the RunInProcess function.
+The **dist** folder should be listed in the .gitignore file.
 
 BuildApplication completely overwrites the application folder if it exists.
 
