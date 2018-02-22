@@ -4,7 +4,7 @@ One of the packages in the collection is considered the primary package, and the
 
 Normally the name of the application is the same as the name of the primary package. 
 
-In the application folder is a workspace **app.dws** that is the entry point of the application. This is a stub or bootstrap workspace. The only code in it is the code needed to load a package. This workspace has a latent expression that loads the primary package (which by definition loads all the dependent packages as well). It then runs the StartUp expression (the StartUp parameters in acreconfig.txt) of the primary package. 
+In the application folder is a workspace **{app-name}.dws** that is the entry point of the application. This is a stub or bootstrap workspace. The only code in it is the code needed to load a package. This workspace has a latent expression that loads the primary package (which by definition loads all the dependent packages as well). It then runs the ApplicationStartup expression (the ApplicationStartUp parameter in acreconfig.txt) of the primary package. 
 
 There is nothing more to an application folder. 
 
