@@ -1,6 +1,12 @@
 A package is the vehicle for distributing your project to other APL programmers (or to yourself), so they can use and embed it in their packages or applications. A package is a stripped down version of the project, with all unnecessary code and files removed, and the source code pre-fixed in a workspace, rather than provided in folders and text files. 
 
-A programmer uses a package by running the LoadPackage function on the package folder. 
+A programmer uses a package by running the LoadPackage function on the package folder.
+
+## Package vs Project
+A project is used if you want to be able to modify the code, run tests, build a package, etc. If you want to just use the project, then a package will do. 
+
+The Acre OpenProject command should open a package as well as project, though of course Acre is not monitoring the package in any way. It simply establishes the code in the workspace.
+ 
 
 ## Package Configuration Parameters
 
