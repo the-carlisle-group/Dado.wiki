@@ -31,4 +31,4 @@ In this case, the Packages folder is the Acre application folder. This structure
 
 ## Application Configuration Parameters
 
-The **ApplicationStartup** parameter is an expression that is 
+The **ApplicationStartup** parameter is an expression that is executed after all the packages have been loaded. 
