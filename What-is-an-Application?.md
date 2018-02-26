@@ -2,9 +2,11 @@ An application is a collection of one or more packages in a folder, called the *
 
 One of the packages in the collection is considered the primary package, and the rest are dependent packages.
 
+Note that because an application is defined as a collection of packages, there is no need to track dependencies within an application. That is, in development mode, or when building the application, we need to know the dependencies, loading recursively, by inspecting the configuration files. But once we have the application folder, this is no longer necessary. Each package in the application folder is simply loaded independently on startup. 
+
 Normally the name of the application is the same as the name of the primary package. 
 
-In the application folder is a workspace **{app-name}.dws** that is the entry point of the application. This is a stub or bootstrap workspace. The only code in it is the code needed to load a package. This workspace has a latent expression that loads the primary package (which by definition loads all the dependent packages as well). It then runs the ApplicationStartup expression (the ApplicationStartUp parameter in acreconfig.txt) of the primary package. 
+In the application folder is a workspace **{app-name}.dws** that is the entry point of the application. This is a stub or bootstrap workspace. The only code in it is the code needed to load packages. This workspace has a latent expression that loads all of the packages. It then runs the ApplicationStartup expression (the ApplicationStartUp parameter in acreconfig.txt) of the primary package. 
 
 There is nothing more to an application folder. 
 
