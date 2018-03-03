@@ -1,4 +1,4 @@
-A package is the vehicle for distributing your project to other APL programmers (or to yourself), so they can use and embed it in their packages or applications. A package is a stripped down version of the project, with all unnecessary code and files removed, and the source code pre-fixed in a workspace, rather than provided in folders and text files. 
+A package is the vehicle for distributing your project to other APL programmers (or to yourself), so they can use and embed it in their packages or applications. A package is a stripped down version of the project, with all unnecessary code and files removed. Other than this, a package is virtually identical to a project. 
 
 A programmer uses a package by running the LoadPackage function on the package folder.
 
