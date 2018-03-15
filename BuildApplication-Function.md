@@ -1,8 +1,8 @@
 ~~~
-Z ← BuildApplication X
+Z ← {Y} BuildApplication X
 ~~~
 
-X is a project space or project folder. Z is 0.
+X is a project space or project folder. Y is an optional Boolean to indicate that development assets should be included. It defaults to 0. Z is 0.
 
 The BuildApplication function builds an application folder. The application folder is created under the **dist/Application** of the project. 
 
