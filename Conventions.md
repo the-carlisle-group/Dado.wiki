@@ -22,5 +22,23 @@ Projects are loaded into a corresponding namespaces. The above projects are load
 #.PhilLast/DateAndTime
 ~~~
 
+Within a project, files are organized under the Assets folder into two groups, one for file required for runtime, on for files required for development purposes, like testing:  
 
+~~~
+/Assets
+/Assets/Runtime
+/Assets/Development
+~~~
 
+The BuildPackage and BuildApplication functions recognize these folders.
+
+Of course there may be many other files not required for either runtime or for development, and these may be placed anywhere. Often there are assets that are required to run build processes. It is recommended these be placed in a Build folder under Assets:
+
+~~~
+/Assets
+/Assets/Runtime
+/Assets/Development
+/Assets/Build
+~~~
+
+However, AcreTools functions do not recognize this folder in any way.
