@@ -1,8 +1,8 @@
 ~~~
-Z ← BuildPackage X
+Z ← {Y} BuildPackage X
 ~~~
 
-X is a project space or project folder. Z is O.
+X is a project space or project folder. Y is an optional Boolean indicating that development assets should be included. It defaults to zero. Z is O.
 
 The **BuildPackage** function takes a project space as its right argument, and builds a package folder.
 The package folder is created under the **dist/Package** folder of the project.
