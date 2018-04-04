@@ -16,4 +16,4 @@ The package folder has the same leaf node name as the project folder. For exampl
 c:/.../Rumba/dist/Package/Rumba
 ~~~
 
-
+If Y is omitted or zero, then under **/Assets**, only the **/Runtime** folder is copied into the package. If Y is 1, then both the **/Runtime** and **/Development** folders are copied.
