@@ -22,7 +22,7 @@ Projects are loaded into a corresponding namespaces. The above projects are load
 #.PhilLast/DateAndTime
 ~~~
 
-Within a project, files are organized under the Assets folder into two groups, one for file required for runtime, on for files required for development purposes, like testing:  
+Within a project, files are organized under the Assets folder into two groups, one for files required for runtime, one for files required for development purposes, like testing:  
 
 ~~~
 /Assets
@@ -42,3 +42,12 @@ Of course there may be many other files not required for either runtime or for d
 ~~~
 
 However, AcreTools functions do not recognize this folder in any way.
+
+There is an additional class of assets that may be required for runtime or development that should be ignored by Git. These are system generated assets - generally files derived from source code. These should be placed under the following folders:
+
+~~~
+/Assets/Runtime/LocallyDerived
+/Assets/Development/LocallyDerived
+~~~
+
+There should be entries for these folders in the .gitignore file.
