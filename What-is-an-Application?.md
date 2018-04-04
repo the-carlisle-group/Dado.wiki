@@ -4,6 +4,20 @@ One of the packages in the collection is considered the primary package, and the
 
 Normally the name of the application is the same as the name of the primary package. 
 
+Consider the FlipDBDesktop application:
+
+~~~ 
+\FlipDBDesktop
+\FlipDBDesktop\FlipDBDesktop.dws
+\FlipDBDesktop\CarlisleGroup\FlipDBDesktop
+\FlipDBDesktop\CarlisleGroup\FlipDB
+\FlipDBDesktop\CarlisleGroup\Rumba
+\FlipDBDesktop\APLTeam\MarkAPL
+\FlipDBDesktop\Dyalog\DFNS
+~~~
+
+The application folder is /FlipDBDesktop, which contains the workspace FlipDBDesktop.dws. This workspace contains all of the code for all of the packages. Each package is in a subfolde, by author name. When a package is included in an application, its APLSource folder is not needed or provided, as the code is already in the .dws file.
+
 There is nothing more to an application folder. 
 
 By itself, it is only useful to programmers or users with Dyalog APL; they can open the application workspace and use the application. They might be presented with a GUI or just some notes in the session.
@@ -13,18 +27,18 @@ Typically, however, the application folder is used by some additional install ro
 An installed Windows application, for example, might look like this:
 
 ~~~
-c:\ProgramFiles\CarlisleGroup\FlipDB Desktop\Packages\FlipDBDesktop.dws
-                                            \   "    \CarlisleGroup\FlipDBDesktop
-                                            \   "    \CarlisleGroup\FlipDB
-                                            \   "    \CarlisleGroup\Rumba
-                                            \   "    \APLTeam\MarkAPL
-                                            \   "    \Dyalog\DFNS
+c:\ProgramFiles\CarlisleGroup\FlipDB Desktop\FlipDBDesktop\FlipDBDesktop.dws
+                                            \   "         \CarlisleGroup\FlipDBDesktop
+                                            \   "         \CarlisleGroup\FlipDB
+                                            \   "         \CarlisleGroup\Rumba
+                                            \   "         \APLTeam\MarkAPL
+                                            \   "         \Dyalog\DFNS
                                             \System\dyalogrt.exe
                                             \System\bridge150-64_unicode.dll
 
 ~~~
 
-In this case, the Packages folder is the Acre application folder. This structure is defined by Acre. The surrounding enviroment, the dyalog system files, all of this is outside the scope of Acre packages and and Acre application. (Note that storing, managing and tracking all the functions and files that create a windows app, for example, are just code and files handled by Acre and Git or your SCM of choice in the normal course. It is simply that Acre does not dictate the structure of anything except the packages folder.)
+In this case, the FlipDBDesktop folder is the Acre application folder. This structure is defined by Acre. The surrounding enviroment, the dyalog system files, all of this is outside the scope of Acre packages and and Acre application. (Note that storing, managing and tracking all the functions and files that create a windows app, for example, are just code and files handled by Acre and Git or your SCM of choice in the normal course. It is simply that Acre does not dictate the structure of anything except the FlipDBDesktop application folder.)
 
 
 ## Application Configuration Parameters
