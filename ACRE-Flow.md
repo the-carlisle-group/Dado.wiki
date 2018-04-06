@@ -28,9 +28,25 @@ We add feature1 and some tests. All tests pass. We commit the code, and release 
 We now want to work on feature2, so we create a branch "feature2', write some code, add the tests, run the tests. All good, so we merge to master, and cut release 0.0.1, and immediately update the version in the master to 0.0.2. 
 
 ~~~
- Master v0.0.0   
-              
+Master 
+v0.0.0   
+  |
+v0.0.1
+  |
+v0.0.2 
+  | ------------------------------------------>  Branch v0.0 
+v1.0.0                                                   |
+  | ----> Branch feature2                                                     |
+v1.0.1
+  |
+v1.0.2
+  |                                 
+v1.0.3 ----------------------------------------------------------> Branch v1.0
+  |
+v2.0.0   
 
+
+  
 
 
 ~~~
