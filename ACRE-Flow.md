@@ -16,10 +16,26 @@ Once a release is cut and tagged, we MUST increment the version in the acreconfi
 
 From time to time, however, we may decide to increase the minor or major version number. In this case, _before_ incrementing the version in the master, we may create a release branch named for the current release. Once this branch is created, we may increment the version number in the master branch and commit. Note that we not required to create the release branch at this point; it may be done at any time in the future by branch at the appropriate release tag.
 
+### Fixing Bugs
+  
 
 
 
 ### Example Timeline
+Consider a new project. It has no features and no code. In the acreconfig file, the version is 0.0.0. 
+We add feature1 and some tests. All tests pass. We commit the code, and release version 0.0.0. We immediately update the version number in the master to 0.0.1.  
+
+We now want to work on feature2, so we create a branch "feature2', write some code, add the tests, run the tests. All good, so we merge to master, and cut release 0.0.1, and immediately update the version in the master to 0.0.2. 
+
+~~~
+ Master v0.0.0   
+              
+
+
+
+~~~
+
+
 
 
 
