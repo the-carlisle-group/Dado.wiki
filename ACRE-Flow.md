@@ -30,21 +30,45 @@ We now want to work on feature2, so we create a branch "feature2', write some co
 ~~~
 Master 
 v0.0.0   
-  |
+  | ---> Branch feature A
+  |             |
+  | <--merge----|
 v0.0.1
-  |
+  | ---> Branch feature B
+  |             |
+  | <--merge----|
 v0.0.2 
   | ------------------------------------------>  Branch v0.0 
-v1.0.0                                                   |
-  | ----> Branch feature2                                                     |
+v1.0.0                                                  |
+  | ---> Branch feature C
+  |             |
+  | <--merge----|
 v1.0.1
-  |
+  | ---> Branch feature D
+  |             |
+  | <--merge----|
 v1.0.2
-  |                                 
+  | ---> Branch feature E
+  |             |
+  | <--merge----|
 v1.0.3 ----------------------------------------------------------> Branch v1.0
-  |
+  |                                                                     |
 v2.0.0   
+   | -----------------> Branch feature F
+   |                         |
+   | ---> Branch feature G   | 
+   |             |           |   
+   | <--merge----|           |
+   |                         |
+   | ---- refresh-------->   |
+   |                         |
+   | <-------merge-----------|
+v2.0.1
+   | 
 
+
+| <--merge----|
+  
 
   
 
