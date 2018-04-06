@@ -14,7 +14,7 @@ The master is always deployable; at any time we may create a release from the ma
 
 Once a release is cut and tagged, we MUST increment the version in the acreconfig file of the master branch. The vast majority of the time, we only increase the patch number, going say from 1.0.8 to 1.0.9. In this case we increment the version number in the acreconfig file and commit to the master. 
 
-From time to time, however, we may decide to increase the minor or major version number. In this case, _before_ incrementing the version in the master, we may create a release branch named for the current release. Once this branch is created, we may increment the version number in the master branch and commit. Note that we not required to create the release branch at this point; it may be done at any time in the future by branch at the appropriate release tag.
+From time to time, however, we may decide to increase the minor or major version number. In this case, _before_ incrementing the version in the master, we may create a release branch named for the current release. Once this branch is created, we may increment the version number in the master branch and commit. Note that we not required to create the release branch at this point; it may be done at any time in the future by branching at the appropriate release tag.
 
 ### Fixing Bugs
   
