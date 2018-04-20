@@ -16,7 +16,10 @@ The **master** branch lives in perpetuity and contains the current release plus 
 1. Create a new feature branch (**NewBranch** function)
 1. Do some work, commit, repeat (**Commit** function)
 1. Run tests. If pass, continue, else go back to previous step.
+1. Pull from server again, update feature branch from master. (Function **UpdateFromMaster**).
 1. Merge to master with single, informative commit message (**MergeToMaster** function)
+
+
 1. Push to server  (**PushMaster**)
 
 If the branch begins to live for a long time, the PullMaster function should be run 
