@@ -27,6 +27,16 @@ The **master** branch lives in perpetuity and contains the current release plus 
 
 ### Detailed Flow
 
+1. **Pull Master from Remote**
+
+Use the **PullMaster** function to fetch and merge. This fetches and merges the master. In the normal course of events, this should be a fast-forward merge. There should be no merge conflicts. 
+
+1. **Create a New Feature Branch**
+
+Create a new branch using **NewBranch** to work on a feature, bug, or enhancement, or just to experiment. Generally the branch should be named for the bug or enhancement, but the name of this branch is not particularly importan. The branch is private and will be deleted soon. Often you may not know exactly what work you are going to do -- in this case I just call it 'dev' or 'wip'.
+
+1.
+
 
 
 ### Managing Releases
