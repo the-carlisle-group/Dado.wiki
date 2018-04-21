@@ -13,15 +13,21 @@ The **master** branch lives in perpetuity and contains the current release plus 
 
 ### Summary:
 
-1. Open project in session
-1. Pull master from remote, ensuring master is up to date using **Git.PullMaster**  
-1. Create a new feature branch based on master using **Git.NewBranch**
-1. Do some work on feature branch, run tests, and commit using **Git.Commit**. Repeat as needed.
+1. Pull master from remote, ensuring master is up to date using **PullMaster**.  
+1. Create a new feature branch based on master using **NewBranch**.
+1. Do some work on feature branch, run tests, and commit using **Commit**. Repeat until feature is complete.
 1. Pull master from server again, updating the local master and merging into feature branch, using
-   **Git.UpdateFromMaster**. Resolve any merge conflicts and commit to feature branch.
-1. Merge to master, squashing, using **Git.MergeToMaster**, providing a new, single, meaningful commit message. 
-1. Push to server using **PushMaster**
-1. Delete feature branch
+   **UpdateFromMaster**. Resolve any merge conflicts and commit to feature branch. Rerun tests;
+   go back one step if necessary.
+1. Merge to master, squashing, using **MergeToMaster**, providing a new, single, meaningful commit message. 
+1. Push to server using **PushMaster**.
+1. Delete feature branch with 'DeleteBranch'.
+
+
+
+### Detailed Flow
+
+
 
 ### Managing Releases
 The master is always deployable; at any time we may create a release from the master. It is arbitray if we cut a release after 1 or 10 commits. The commit messages since the last release are a default set of release notes. When we cut a release, we are releasing the version that is specified in the acreconfig file. The master should be tagged, marking the release.
@@ -32,4 +38,3 @@ From time to time, however, we may decide to increase the minor or major version
 
 ### Fixing Bugs
   
-
