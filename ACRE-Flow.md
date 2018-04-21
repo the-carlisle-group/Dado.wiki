@@ -27,17 +27,17 @@ The **master** branch lives in perpetuity and contains the current release plus 
 
 ### Detailed Flow
 
-1. **Pull Master from Remote**
+1. **Pull Master from Remote.**
+ Use the **PullMaster** function to fetch and merge. This must be done when you are on the master branch. This fetches and merges the master. In the normal course of events, this should be a fast-forward merge. There should be no merge conflicts. On a one-man team, this step is often unnecessary, but it can't hurt. 
 
-Use the **PullMaster** function to fetch and merge. This fetches and merges the master. In the normal course of events, this should be a fast-forward merge. There should be no merge conflicts. 
+1. **Create a New Feature Branch.**
+ Create a new branch using **NewBranch** to work on a feature, bug, or enhancement, or just to experiment. Generally the branch should be named for the bug or enhancement, but the name of this branch is not particularly important. The branch is private and will be deleted soon. Often you may not know exactly what work you are going to do -- in this case I just call it 'dev' or 'wip'. 
 
-1. **Create a New Feature Branch**
+1. ** Work, Test, Commit, and Repeat.**
+ Creating a new branch makes the new branch the current branch, so now you are ready to make changes, run your tests, and commit. Use the **Commit** function to commit often. There is no need to craft a meaningful commit message - the Commit function accepts an empty string. There is no need that your tests need to pass on each commit. Always Commit before working on another branch or doing some other operation. Leave your working directory clean. At some point the feature is complete. At this point, your tests MUST pass. You still don't need a meaningful commit message - this comes later.   
 
-Create a new branch using **NewBranch** to work on a feature, bug, or enhancement, or just to experiment. Generally the branch should be named for the bug or enhancement, but the name of this branch is not particularly importan. The branch is private and will be deleted soon. Often you may not know exactly what work you are going to do -- in this case I just call it 'dev' or 'wip'.
-
-1.
-
-
+1. **Update Branch from Master.**
+ Our feature branch is complete, and we want to merge it to the master. However, we want to first make sure that the master is up-to-date, using **UpdateFromMaster**. This function fetches and merges the master from the origin. It must be a fast-forward merge. Then, it merges the master into the current feature branch. There may be conflicts. Review 
 
 ### Managing Releases
 The master is always deployable; at any time we may create a release from the master. It is arbitray if we cut a release after 1 or 10 commits. The commit messages since the last release are a default set of release notes. When we cut a release, we are releasing the version that is specified in the acreconfig file. The master should be tagged, marking the release.
@@ -46,5 +46,4 @@ Once a release is cut and tagged, we MUST increment the version in the acreconfi
 
 From time to time, however, we may decide to increase the minor or major version number. In this case, _before_ incrementing the version in the master, we may create a release branch named for the current release. Once this branch is created, we may increment the version number in the master branch and commit. Note that we not required to create the release branch at this point; it may be done at any time in the future by branching at the appropriate release tag.
 
-### Fixing Bugs
   
