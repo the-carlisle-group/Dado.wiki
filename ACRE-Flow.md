@@ -21,7 +21,7 @@ The **master** branch lives in perpetuity and contains the current release plus 
    go back one step if necessary.
 1. Merge to master, squashing, using **MergeToMaster**, providing a new, single, meaningful commit message. 
 1. Push to server using **PushMaster**.
-1. Delete feature branch with 'DeleteBranch'.
+1. Delete feature branch with **DeleteBranch**.
 
 
 
@@ -33,11 +33,20 @@ The **master** branch lives in perpetuity and contains the current release plus 
 1. **Create a New Feature Branch.**
  Create a new branch using **NewBranch** to work on a feature, bug, or enhancement, or just to experiment. Generally the branch should be named for the bug or enhancement, but the name of this branch is not particularly important. The branch is private and will be deleted soon. Often you may not know exactly what work you are going to do -- in this case I just call it 'dev' or 'wip'. 
 
-1. ** Work, Test, Commit, and Repeat.**
+1. **Work, Test, Commit, and Repeat.**
  Creating a new branch makes the new branch the current branch, so now you are ready to make changes, run your tests, and commit. Use the **Commit** function to commit often. There is no need to craft a meaningful commit message - the Commit function accepts an empty string. There is no need that your tests need to pass on each commit. Always Commit before working on another branch or doing some other operation. Leave your working directory clean. At some point the feature is complete. At this point, your tests MUST pass. You still don't need a meaningful commit message - this comes later.   
 
 1. **Update Branch from Master.**
- Our feature branch is complete, and we want to merge it to the master. However, we want to first make sure that the master is up-to-date, using **UpdateFromMaster**. This function fetches and merges the master from the origin. It must be a fast-forward merge. Then, it merges the master into the current feature branch. There may be conflicts. Review 
+ Our feature branch is complete, and we want to merge it to the master. However, we want to first make sure that the master is up-to-date, using **UpdateFromMaster**. This function fetches and merges the master from the origin. It must be a fast-forward merge. Then, it merges the master into the current feature branch. There may be conflicts. Resolve conflicts and commit. This is the only place where conflicts should occur.
+
+1. **Merge Branch back in to Master**
+ Now we a ready to merge the feature branch into the master branch using **MergeToMaster**. This function assumes we are currently in the feature branch. It checks out the master branch and does a squash commit, placing one new commit with all of the changes onto the master.
+
+1. **Push to Origin**
+ The master is now ready to be pushed to the origin, using PushMaster. As long as one else has pushed since step 4, this go smoothly. If the push is rejected, delete the commit we just made and the local master, using **RollBackMaster** and go back to step 4.
+
+1. **Delete the Feature Branch** 
+ When we have successfully pushed to the origin, we may delete the feature branch using **DeleteBranch**. 
 
 ### Managing Releases
 The master is always deployable; at any time we may create a release from the master. It is arbitray if we cut a release after 1 or 10 commits. The commit messages since the last release are a default set of release notes. When we cut a release, we are releasing the version that is specified in the acreconfig file. The master should be tagged, marking the release.
