@@ -61,6 +61,9 @@ From time to time, we need to release a new version or a patch to an existing ve
       NewVersionBranch '2.0.0'
 ~~~
 
+There is generally a slightly different process for a new release and a patch to an existing release. For a new release (x.y.0), all of the work and testing has been done on feature branches that have been previously merged to the master. For a new release, the only thing that happens to the source code on the version branch is that the version number is bumped up. For a patch to an existing release, the version must be bumped, the bug must be fixed, a new test perhaps written, (and tests run, etc.).   
+
+
 In this example, if version 2.0.0 does not exist, this creates a new branch version/2.0.0. If the version already exists then the branch would be named version/2.0.1. Once we have the new version branch, there should be one very minor change: just bumping up the version number in a the configuration file (or in a function) (??? Why not do this automatically? If we know were the version goes, just do it!) . There should be few, if any, other changes to the code base. Creating a new version should be a very lightweight task, it should take no time. (Note there will generally be additional build routines performed - more on that in a moment.) Now we commit the change and tag the version using the **TagVersion** function: 
 
 ~~~
@@ -77,6 +80,14 @@ Finally, we merge the version into the master branch using the **MergeVersionBra
 ~~~ 
 
 ## Best Practices
+
+
+### Avoid Patches
+AcreFlow is designed for new releases and patches to the existing release. Generally each release should be an increment of the minor version or the major version, for example 1.0.0, 1.1.0, 1.2.0, 2.0.0, 2.1.0, etc. From time to time, it may be necessary to patch the current release, for example 2.1.1, but in general a new release 2.2.0 is preferred. 
+
+AcreFlow accommodates, but discourages, patches to previously releases. These should be reserved for critical bug fixes for customers unable to upgrade for one reason or another. If you find that your process requires regular patches for multiple bugs on multiple versions, this is NOT the flow for you. 
+
+AcreFlow is NOT designed for parallel development of multiple versions. If you need have 2.0.0 and 3.0.0 and need to release 2.1.0 and 3.1.0, and then 2.2.0 and 3.2.0, etc., this flow is NOT for you.  
 
 ### Avoid Long-lived Feature Branches
 All branches should be as short-lived as possible. However, from time to time, you may have a feature branch that takes a relatively long time to complete. To avoid the potential of one, big, complex rebase when the feature is complete, you should squash and rebase regularly before merging to the master.     
