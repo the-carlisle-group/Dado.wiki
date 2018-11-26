@@ -1,4 +1,4 @@
-## Work on a Feature Branch
+### Work on a Feature Branch
 
 | Function  | Description |
 | -----  | ---- |
