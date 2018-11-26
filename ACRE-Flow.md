@@ -7,7 +7,7 @@ AcreFlow is designed for projects where each production release is based on the 
 AcreFlow has a small set of functions that thinly sit on top of Git to support the workflow.    
 
 ## Branches
-AcreFlow has one permanent, public branch named the **master** and three types of temporary, private branches: **feature**, **release**, and **patch**.
+AcreFlow has one permanent, public branch named the **master** and two types of temporary, private branches: **feature**, and **version**.
 
 ### Master Branch
 The *master* branch is the only permanent, eternal branch. All other branches are temporary and are merged to the master when appropriate and then deleted.
@@ -54,35 +54,27 @@ Once we have resolved the conflicts and finished rebasing with RebaseContinue (o
 This does a fast-forward merge, placing our single commit onto the master branch, and then deletes our feature branch. 
 
  
-### Release Branches 
-From time to time, we need to release a version. This is done with **NewReleaseBranch** function: 
+### Version Branches 
+From time to time, we need to release a new version or a patch to an existing version. This is done with **NewVersionBranch** function: 
 
 ~~~
-      NewReleaseBranch '2.0.0'
+      NewVersionBranch '2.0.0'
 ~~~
 
-This creates a new branch release/2.0.0. The release should be higher than any previous release, and the patch number should be 0. Once we have completed whatever work necessary for the release (perhaps just bumping up the release number in a configuration file or function) we merge to the master:
+In this example, if version 2.0.0 does not exist, this creates a new branch version/2.0.0. If the version already exists then the branch would be named version/2.0.1. Once we have the new version branch, there should be one very minor change: just bumping up the version number in a the configuration file (or in a function) (??? Why not do this automatically? If we know were the version goes, just do it!) . There should be few, if any, other changes to the code base. Creating a new version should be a very lightweight task, it should take no time. (Note there will generally be additional build routines performed - more on that in a moment.) Now we commit the change and tag the version using the **TagVersion** function: 
 
 ~~~
-      MergeReleaseBranch ''
+      Commit ''
+      TagVersion ''  
 ~~~
 
-This creates a single commit, with the commit message 'Version 2.0.0', tags it '2.0.0', and merges it to the master branch. It may also create a merge commit if additional feature branches have been added to the master in the meantime. Regardless, there should be no merge conflicts. The release branch is then deleted.
-
-### Patch Branches
-Patch branches are used to patch the current release or a previous release. An existing version tag must be provided to the **NewPatchBranch** function:
-~~~
-      NewPatchBranch '3.2.1'
-~~~
-This creates a new branch named 'patch/3.2.2'. AcreFlow automatically bumps up the patch number by 1.  Once work is completed, the **MergePatchBranch** function merges the patch branch to the master: 
+This squashes the commits (usually just the one minor change to the version, but there could be more) into a single commit with the commit message "Version 2.0.0", and tags it "2.0.0". Now we have an official commit id for the version. 
+At this point we may run any additional build routines, or they may be run at any time later. 
+Finally, we merge the version into the master branch using the **MergeVersionBranch** function:
 
 ~~~
-     MergePatchBranch ''
-~~~
-
-This creates a commit with the commit message *Patch 3.2.2*, and a merge commit with the message *Merge branch 'patch/6.0.3'*  If the patch is made to the current version, then a regular merge is done, and the changes are merged into the tip of the master branch. Thus bug fixes to the current version are propagated to the master. If the patch is made to an old version, then the merge is done with "-s ours". This merge stragegy keeps the history of the patch branch (just the one, squashed commit), but does not merge any changes into the master.
-
-Thus, if you fix a bug in the current version and issue a patch, you will have fixed the bug in the master branch. But if you need to fix the same bug in older versions, you must do them each individually.
+      MergeVersionBranch ''
+~~~ 
 
 ## Best Practices
 
