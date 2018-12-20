@@ -7,7 +7,7 @@ AcreFlow is designed for projects where each production release is based on the 
 AcreFlow has a small set of functions that thinly sit on top of Git to support the workflow.    
 
 ## Branches
-AcreFlow has one permanent, public branch named the **master** and two types of temporary, private branches: **feature**, and **version**.
+AcreFlow has one permanent, public branch named the **master** and two types of temporary, private branches: **feature**, and **release**.
 
 ### Master Branch
 The *master* branch is the only permanent, eternal branch. All other branches are temporary and are merged to the master when appropriate and then deleted.
