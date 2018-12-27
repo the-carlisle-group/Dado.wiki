@@ -10,30 +10,10 @@ AcreFlow has a small set of functions that thinly sit on top of Git to support t
 AcreFlow has one permanent, public branch named the **master** and two types of temporary, private branches: **feature**, and **release**.
 
 ### Master Branch
-The *master* branch is the only permanent, public, eternal branch. All other branches are temporary, local, and are merged to the master when appropriate and then deleted.
+The *master* branch is the only permanent, public, eternal branch. All other branches are temporary, local, and are merged to the master when appropriate and then deleted. In general, no work is ever done directly on the master branch. The master branch is **always** deployable. We can cut a release at any time, after any feature branch is merged into the master.  A release is an easy, one-click operation. 
 
 ### Feature Branches
-Feature branches are where almost all work gets done. All work for the upcoming release gets done in feature branches, from new features, minor enhancments, cleanup and refactoring, and bug fixes. Features branches should generally be named for the task in question, but often we don't know precisely what we are going to work on, so there is nothing wrong with naming it WIP for work in progress, or some such. The name of the branch is temporary anyway, and a final commit message will describe the feature. So don't worry about the name. The **NewFeatureBranch** function creates a new feature branch and changes us to that branch:  
-
-~~~
-      NewFeatureBranch 'Add new widget'
-~~~
-
-This creates the branch 'feature/Add-new-widget'. We can now get to work on this branch, implementing our feature. From time to time we may commit our changes using the **Commit** function: 
-
-~~~
-      Commit ''
-~~~
- 
-It is a good practice to commit often so that your working directory is clean and it is easy to switch branches. There is no need to provide a commit messsage. AcreFlow will automatically provide the message 'Save point'. No significance should be attached to these individual commits as they will all be subsequently squashed into a single commit. (If your feature requires multiple significant commit messages, you should think about breaking it up into multiple feature branches).
-
-Now our feature branch has only one commit that is not on the master. However, the master may have been updated by others (or ourselves) since we branched, so we use the **RebaseFeatureBranch** function to incorporate these commits:
-
-~~~
-      RebaseFeatureBranch ''
-~~~
-
-When we created our feature branch it was *based* on the master at that time. The master may now have advanced with other commits by other team members. This *rebases* our feature branch on the master as it is now, and applies our changes. **There is potential for conflict here.**  If there are conflicts, they must be resolved, and then rebase completed using the RebaseContinue function: 
+Feature branches are where almost all work gets done. All work for the upcoming release gets done in feature branches, from new features, minor enhancments, cleanup and refactoring, and bug fixes. Features branches should generally be named for the task in question, but often we don't know precisely what we are going to work on, so there is nothing wrong with naming it WIP for work in progress, or some such. The name of the branch is temporary and local anyway, and a final commit message will describe the feature. 
 
 ~~~
       RebaseContinue ''
@@ -49,7 +29,7 @@ This does a fast-forward merge, placing our single commit onto the master branch
 
  
 ### Version Branches 
-From time to time, we need to release a new version or a patch to an existing version. This is done with **NewVersionBranch** function: 
+Version branches are extremely short lived. When releasing new version, there is no interaction   The only purposes of a version branch is to bump up the version number. No other work should happen     From time to time, we need to release a new version or a patch to an existing version. This is done with **NewVersionBranch** function: 
 
 ~~~
       NewVersionBranch '2.0.0'
