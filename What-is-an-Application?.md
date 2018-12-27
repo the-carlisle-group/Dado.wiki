@@ -1,6 +1,6 @@
-An application is a collection of packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files.
+An application is a collection of one or more packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files.
 
-One of the packages in the collection is considered the primary package, and the rest are dependent packages.
+One of the packages in the collection is considered the primary package, and the rest are dependent packages. There may be zero dependent packages. 
 
 Normally the name of the application is the same as the name of the primary package. 
 
