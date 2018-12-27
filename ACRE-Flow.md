@@ -1,8 +1,8 @@
 # AcreFLow
 ## Introduction
-AcreFlow is a radically simplified Git branching model and workflow designed for small teams of APL programmers. It is based on OneFlow by Adam Ruka ( https://www.endoflineblog.com/oneflow-a-git-branching-model-and-workflow ). In fact AcreFlow *is* OneFlow, with some additional simplifying assumptions.
+AcreFlow is a radically simplified Git branching model and workflow designed for small teams of APL programmers. It is based on OneFlow by Adam Ruka ( https://www.endoflineblog.com/oneflow-a-git-branching-model-and-workflow ).
 
-AcreFlow is designed for projects where each production release is based on the previous production release. The current production release may be patched as many times as necessary until the next release comes out. Older versions versions may be maintained as well, but patches to old versions should be an exception and not the rule. Patches to the current version are incorporated into current delelopment, but patches to older versions are not. Thus, while it is possible to maintain old versions, and to patch them as many times as necessary, it is not encouraged.
+AcreFlow is designed for projects where each production release is based on the previous production release. Older versions versions may be maintained as well, but patches to old versions should be an exception and not the rule. Patches to the current version are incorporated into current delelopment, but patches to older versions are not. Thus, while it is possible to maintain old versions, and to patch them as many times as necessary, it is not encouraged.
 
 AcreFlow has a small set of functions that thinly sit on top of Git to support the workflow.    
 
@@ -10,7 +10,7 @@ AcreFlow has a small set of functions that thinly sit on top of Git to support t
 AcreFlow has one permanent, public branch named the **master** and two types of temporary, private branches: **feature**, and **release**.
 
 ### Master Branch
-The *master* branch is the only permanent, eternal branch. All other branches are temporary and are merged to the master when appropriate and then deleted.
+The *master* branch is the only permanent, public, eternal branch. All other branches are temporary, local, and are merged to the master when appropriate and then deleted.
 
 ### Feature Branches
 Feature branches are where almost all work gets done. All work for the upcoming release gets done in feature branches, from new features, minor enhancments, cleanup and refactoring, and bug fixes. Features branches should generally be named for the task in question, but often we don't know precisely what we are going to work on, so there is nothing wrong with naming it WIP for work in progress, or some such. The name of the branch is temporary anyway, and a final commit message will describe the feature. So don't worry about the name. The **NewFeatureBranch** function creates a new feature branch and changes us to that branch:  
@@ -26,12 +26,6 @@ This creates the branch 'feature/Add-new-widget'. We can now get to work on this
 ~~~
  
 It is a good practice to commit often so that your working directory is clean and it is easy to switch branches. There is no need to provide a commit messsage. AcreFlow will automatically provide the message 'Save point'. No significance should be attached to these individual commits as they will all be subsequently squashed into a single commit. (If your feature requires multiple significant commit messages, you should think about breaking it up into multiple feature branches).
-
-When the feature is complete, all commits should be squashed using the **Squash** function. At this point, a meaningful commit message should be specified: 
-
-~~~
-      Squash 'meaningful commit message'
-~~~
 
 Now our feature branch has only one commit that is not on the master. However, the master may have been updated by others (or ourselves) since we branched, so we use the **RebaseFeatureBranch** function to incorporate these commits:
 
