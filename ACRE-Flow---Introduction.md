@@ -1,5 +1,3 @@
-# AcreFLow
-## Introduction
 AcreFlow is a radically simplified Git branching model and workflow designed for small teams of APL programmers. It is based on OneFlow by Adam Ruka ( https://www.endoflineblog.com/oneflow-a-git-branching-model-and-workflow ).
 
 AcreFlow is designed for projects where each production release is based on the previous production release. Older versions versions may be maintained as well, but patches to old versions should be an exception and not the rule. Patches to the current version are incorporated into current delelopment, but patches to older versions are not. Thus, while it is possible to maintain old versions, and to patch them as many times as necessary, it is not encouraged.
