@@ -7,8 +7,7 @@ A project is used if you want to be able to modify the code, run tests, build a 
 
 In order to build a package from a project, we need to know what APL code is needed for runtime. This is done by configuration (not convention). Thus we need a parameter in the **acreconfig.txt** file: 
 
-
-The **RuntimeSpaces** parameter specifies a list of one or more top-level namespaces that should be included in the package. In practice, all namespaces not listed here are removed in the package. This means that all other items in the project root like functions, variables, etc., are included. If blank or not defined, no namespaces are included. 
+The **DevelopmentSpaces** parameter specifies a list of one or more top-level namespaces that are not distributed in the package. 
 
 
 
