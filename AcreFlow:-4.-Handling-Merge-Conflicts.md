@@ -1,4 +1,4 @@
-If any commits were applied to the master after the feature branch was created, then MergeFeatureBranch will fail with a ***not rebased to master*** message. This is because MergeFeatureBranch insists on a fast-forward merge. When this happens, run the **RebaseFeatureBranch** function:
+When a feature branch is created, it is *based* on the master branch at that moment. If any commits are applied to the master after the feature branch is created, and before merging the feature branch, then MergeFeatureBranch will fail with a ***not rebased to master*** message. This is because MergeFeatureBranch insists on a fast-forward merge. When this happens, run the **RebaseFeatureBranch** function:
 
 ~~~
       RebaseFeatureBranch ''
@@ -43,4 +43,7 @@ This lists the workpace items (and/or files) that need to be resolved. Simply ed
 ~~~
       RebaseContinue ''
 ~~~   
- 
+
+You are now ready to run your tests and attempt MergeFeatureBranch again.
+
+There is no need to wait until MergeFeatureBranch fails in order to rebase. At any time on the feature branch you may run RebaseFeatureBranch, and it is a good practice to do this regularly if your feature branch is long-lived, and you or others are commiting work to the master in the meantime.
