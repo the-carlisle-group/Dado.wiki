@@ -18,6 +18,11 @@ This function will:
 1. Merge the the release branch into the master
 1. Delete the release branch
 1. Tag the version
+1. Push to GitHub
+1. NYI: Draft a new GitHub release with release notes
+1. NYI: Upload all release artifacts
+
+
 
 
 
