@@ -10,6 +10,6 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **ApplicationStartup**: A callback function assigned to ⎕LX in the application workspace. 
 
-1. **Version**:  The version number. This parameter is set automatically be ReleaseNewVersion. It should not be manually modified.
+1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
 
 
