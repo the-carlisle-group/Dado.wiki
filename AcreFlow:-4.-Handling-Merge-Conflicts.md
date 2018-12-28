@@ -1,4 +1,4 @@
-If any commits were applied to the master after the feature branch was created, then MergeFeatureBranch will fail with a *not rebased to master* message. This is because MergeFeatureBranch insists on a fast-forward merge. When this happens, run the *RebaseFeatureBranch* function:
+If any commits were applied to the master after the feature branch was created, then MergeFeatureBranch will fail with a ***not rebased to master*** message. This is because MergeFeatureBranch insists on a fast-forward merge. When this happens, run the *RebaseFeatureBranch* function:
 
 ~~~
       RebaseFeatureBranch ''
