@@ -1,1 +1,22 @@
-Adding a feature...
+Virtually all work gets done on feature branches. To fix a bug, make an enhancement, or implement a new feature, create a 
+feature branch using the **NewFeatureBranch** function:
+
+~~~
+      NewFeatureBranch 'my new feature'
+~~~ 
+
+Now write code to implement the feature or fix the bug, and commit the changes:
+
+~~~
+      Commit '' 
+~~~ 
+
+There is no need to provide a commit message here; AcreFlow will provide the default message "Save point". You may want to commit multiple times while implement your feature or fixing your bug.  
+
+When the feature is complete, merge the branch back into the master, providing a final commit message:
+
+~~~
+      MergeFeatureBranch 'final commit message here'
+~~~
+
+This squashes all the 'Save point' commits into a single commit, merges the branch back into the master, and then deletes the feature branch which is no longer needed.
