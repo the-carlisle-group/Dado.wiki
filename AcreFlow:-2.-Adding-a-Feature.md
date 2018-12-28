@@ -5,7 +5,7 @@ feature branch using the **NewFeatureBranch** function:
       NewFeatureBranch 'my new feature'
 ~~~ 
 
-Now write code to implement the feature or fix the bug, and commit the changes:
+Now write code to implement the feature or fix the bug, and commit the changes using the **Commit** function:
 
 ~~~
       Commit '' 
