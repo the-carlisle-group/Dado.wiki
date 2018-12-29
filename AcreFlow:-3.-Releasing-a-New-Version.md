@@ -8,6 +8,7 @@ The right argument may be 'major', 'minor', or 'patch'. You can also provide an 
 
 This function will:
 
+1. Pull master from GitHub
 1. Create a release branch
 1. Increment the version 
 1. Generate release notes based on commit messages
