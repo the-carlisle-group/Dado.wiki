@@ -27,5 +27,5 @@ This function will:
 1. Delete the branch
 1. Push to GitHub 
 
-
+The merge strategy employed here places the tagged version commit on the master, and then a new merge commit that completely ignores the tagged version. 
 
