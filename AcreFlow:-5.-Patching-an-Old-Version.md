@@ -15,7 +15,7 @@ Version x.y.z. must already exist. The patched version will be x.y.z+1, and must
 Then run **ReleaseOldPatch**
 
 ~~~
-      ReleaseOldBranch ''
+      ReleaseOldPatch ''
 ~~~ 
 
 This function will:
