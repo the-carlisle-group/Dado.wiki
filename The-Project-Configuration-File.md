@@ -12,4 +12,8 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
 
+1. **GitHubAccount** The GitHub owner, used when creating releases and uploading assets on GitHub.
+
+1. **ReleaseArtifacts** A list of files, relative to the project folder, usually located under the /dist  folder. These files are uploaded to GitHub when releasing a new version. 
+
 
