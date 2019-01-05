@@ -10,9 +10,9 @@ This function will:
 
 1. Pull master from GitHub
 1. Create a release branch
-1. Increment the version 
+1. Increment the version
+1. Commit changes
 1. Generate release notes based on commit messages
-1. Commit changes 
 1. Build the package
 1. Build the application
 1. Run the OnRelease call back specified in the acre config file
@@ -20,8 +20,8 @@ This function will:
 1. Delete the release branch
 1. Tag the version
 1. Push to GitHub
-1. NYI: Draft a new GitHub release with release notes
-1. NYI: Upload all release artifacts
+1. Draft a new GitHub release with release notes
+1. Upload all release artifacts
 
 
 
