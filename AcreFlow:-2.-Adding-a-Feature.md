@@ -21,6 +21,12 @@ When the feature is complete, merge the branch back into the master, providing a
 
 This squashes all the 'Save point' commits into a single commit, merges the branch back into the master, and then deletes the feature branch which is no longer needed.
 
-Choose this message carefully; it will become a release note. You can prefix the message with a tilde (~) to omit the commit message from the release notes. This is useful for changes that end users have no interest in. 
+Choose this message carefully; it will become a release note. You can prefix the message with a tilde (~) to omit the commit message from the release notes. This is useful for changes that end users have no interest in:
+
+~~~
+      MergeFeatureBranch '~Cleanup and refactor widget code'
+~~~
+
+
 
 
