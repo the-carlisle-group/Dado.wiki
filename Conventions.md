@@ -51,3 +51,14 @@ There is an additional class of assets that may be required for runtime or devel
 ~~~
 
 There should be entries for these folders in the .gitignore file.
+
+The /dist folder contains the results of doing a release. It should have an entry in the .gtignore file. This folder is entirely deleted and recreated by **ReleaseNewVersion**. It will look like:
+~~~
+/dist/Package
+/dist/Application
+/dist/ReleaseNotes
+/dist/ReleaseArtifacts
+~~~
+
+
+ 
