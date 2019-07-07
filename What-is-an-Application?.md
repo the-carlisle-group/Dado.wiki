@@ -16,7 +16,7 @@ Consider the FlipDBDesktop application:
 \FlipDBDesktop\Dyalog\DFNS
 ~~~
 
-The application folder is /FlipDBDesktop, which contains the workspace FlipDBDesktop.dws. This workspace contains all of the code for all of the packages. Each package is in a subfolde, by author name. When a package is included in an application, its APLSource folder is not needed or provided, as the code is already in the .dws file.
+The application folder is /FlipDBDesktop, which contains the workspace FlipDBDesktop.dws. This workspace contains all of the code for all of the packages. Each package is in a subfolder, by author name. When a package is included in an application, its APLSource folder is not needed or provided, as the code is already in the .dws file.
 
 There is nothing more to an application folder. 
 
