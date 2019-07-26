@@ -15,7 +15,7 @@ Feature branches are where almost all work gets done, including new features, mi
 
 ### Release Branches 
 Release branches are extremely short lived.
-For new releases, no manual work is performed on a release branch. They only purposes of a release branch is to have a tagged commit on the master that records the new version number.  AcreFlow handles this all automatically.
+For new releases, no manual work is performed on a release branch. The only purposes of a release branch is to have a tagged commit on the master that records the new version number.  AcreFlow handles this all automatically.
 
 From time to time, however, we may need to patch an old version. In this case, a release branch is created manually, the bug is fixed, tests run, and then it is merged back to the master. This is the only time that manual work is done on a release branch.
 
