@@ -9,7 +9,7 @@ Go to GitHub and create a new repository. Use the same name for the repository a
 https://github.com/PaulMansour/MyTest1.git
 ~~~
 
-## 2. Pushing the Project to GitHub
+## 2. Push the Project to GitHub
 
 Once we have a GitHub repository, we must turn the Acre project into a local repository and push it up to GitHub using the AddToGitHub command which takes the URL noted above as an argument. (Make sure you are in the project space or any subspace of the project before running the command):
 
