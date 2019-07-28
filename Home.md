@@ -39,7 +39,7 @@ https://github.com/PaulMansour/MyTest1.git
 
 Once we have a GitHub repository, we must turn the Acre project into a local repository and push it up to GitHub using the AddToGitHub command which takes the URL noted above as an argument:
 
->  Make sure you are in the project namespace or any subspace of the project before running the command. All AcreTools that are project specific assume take the current namespace, which implies the project, as an implicit input. 
+>  Make sure you are in the project namespace or any subspace of the project before running the command. All AcreTools commands that are project specific take the current namespace as an implicit input. The current namespace implies the project. 
 
 ~~~
       ]ACRETOOLS.addtogithub https://github.com/PaulMansour/MyTest1.git
