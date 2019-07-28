@@ -11,7 +11,7 @@ https://github.com/PaulMansour/MyTest1.git
 
 ## 2. Pushing the Project to GitHub
 
-Once we have a GitHub repository, we can turn the Acre project into a local repository and push it up to GitHub using the AddToGitHub command which takes the URL noted above as an argument. (Make sure you are in the project space or any subspace of the project before running the command):
+Once we have a GitHub repository, we must turn the Acre project into a local repository and push it up to GitHub using the AddToGitHub command which takes the URL noted above as an argument. (Make sure you are in the project space or any subspace of the project before running the command):
 
 ~~~
       ]ACRETOOLS.addtogithub https://github.com/PaulMansour/MyTest1.git
