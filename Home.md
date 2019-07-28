@@ -8,4 +8,6 @@ c:/users/[username]/Documents/MyUCMDs
 ~~~
 
 which should already be in the search path in your Dyalog session. Restart APL and you should see the AcreTools commands. If not, verify the user command configuration settings are pointing to the proper location.
+
+To update an existing installation, simply overwrite the existing file and folder. You may need to run ]Ureset from the Dyalog session to see new commands. 
  
