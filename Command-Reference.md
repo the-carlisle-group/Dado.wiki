@@ -74,6 +74,26 @@ Most AcreTools commands operate on a specific project. The project is determined
 
 `]AcreTools.ShowTags`
 
+## SourceCode
+
+`]AcreTools.SourceCode command
+
+Display the source code of the command (or any command sub-function)
+
+~~~
+      ]ACRETOOLS.sourcecode Commit
+ Commit←{                               
+     ⍝ ⍺ ←→ [Project Folder|Space]      
+     ⍝ ⍵ ←→ Message                     
+     ⍺←0                                
+     p←GetProjectFolder ⍺               
+     nm←'master'≢p GetCurrentBranch''   
+     m←⍵,(nm∧0=≢⍵)/'Save point'         
+     _←p RunGitCommand'add --all'       
+     ⊃p RunGitCommand'commit -m "',m,'"'
+ }                                      
+~~~
+
 ## Version
 
 `]AcreTools.Version`
