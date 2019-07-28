@@ -137,9 +137,13 @@ M       #.CarlisleGroup.AcreTools.UserCommandList
 
 `]AcreTools.ShowChanges`
 
+Display all uncommitted and committed changed items on the current branch of the current project as compared to the master branch. In other words, show all items that you have changed since creating the feature branch. 
+
 ## ShowHistory
 
-`]AcreTools.ShowHistory`
+`]AcreTools.ShowHistory item`
+
+Display the function history. Item may be the fully qualified path 
 
 ## ShowProjects
 
