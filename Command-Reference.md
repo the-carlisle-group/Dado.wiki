@@ -45,19 +45,28 @@ Merges feature branch into master, and then deletes it. Choose the message caref
 
 ## ReleaseNewVersion
 
-`]AcreTools.ReleaseNewVersion [patch|minor|major]`
+`]AcreTools.ReleaseNewVersion [major|minor|patch]`
+
+Releases a new version. The argument may be omitted and will default to `patch`. This command bumps up the version number (major, minor, or patch, depending on the argument) commits and tags the release, builds the package and application, builds any additional application specific artifacts, generates release notes, creates a new release on GitHub and uploads all the release artifacts.
 
 ## RebaseFeatureBranch
 
 `]AcreTools.RebaseFeatureBranch`
 
+Rebases a feature branch to the master branch.
+
 ## RebaseContinue
 
 `]AcreTools.RebaseContinue`
 
+Completes the rebase after resolving merge conflicts.
+
 ## RunGitCommand
 
 `]AcreTools.RunGitCommand command`
+
+Runs any arbitrary Git command on the current project.
+
 
 ## ShowBranches
 
