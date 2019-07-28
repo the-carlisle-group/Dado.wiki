@@ -1,4 +1,4 @@
-Most AcreTools commands operate on a specific project. The project is determined by the current namespace in the session when calling the command. The current namespace may be the root of the project or any subspace of the project.
+Most AcreTools commands operate on the **current** project. The current project is determined by the current namespace in the session when calling the command. The current namespace may be the root of the project or any subspace of the project.
 
 * [AddToGitHub](#addtogithub)
 * [CheckOut](#checkout)
@@ -15,23 +15,33 @@ Most AcreTools commands operate on a specific project. The project is determined
 
 ## AddToGitHub
 
-`]AcreTools.AddToGitHub url`
+`]AcreTools.AddToGitHub URL`
+
+Enhances the current project into a Git repository and imports it into the new, empty GitHub repository at the URL. 
 
 ## CheckOut
 
-`]AcreTools.CheckOut branch` 
+`]AcreTools.CheckOut branch`
+
+Checks out a branch. 
 
 ## Commit
 
 `]AcreTools.Commit [message]`
 
+Commits changes on the current branch. The vast majority of the time this branch will be a feature branch, and there is no need to provide a message. All commits on a feature branch are squashed and the messages discarded when merging. If on the master branch, a message is required.
+
 ## NewFeatureBranch 
 
 `]AcreTools.NewFeatureBranch name`
 
+Create and switch to a new feature branch. 
+
 ## MergeFeatureBranch
 
 `]AcreTools.MergeFeatureBranch message`
+
+Merges feature branch into master, and then deletes it. Choose the message carefully, as it will become a release note. You may prepend the message with a tilde (~) to omit the message from the release notes.
 
 ## ReleaseNewVersion
 
