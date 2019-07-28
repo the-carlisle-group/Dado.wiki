@@ -72,17 +72,69 @@ Runs any arbitrary Git command on the current project.
 
 `]AcreTools.ShowBranches`
 
+Display branches of the current project.
+
+~~~
+      ]aCRETOOLS.showbranches
+* master                              
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/master               
+~~~
+
+
 ## ShowCommit
 
 `]AcreTools.ShowCommit`
 
-## ShowCommits
+yShowCommits
  
-`]AcreTools.ShowCommits`
+`]AcreTools.ShowCommitSummary [n]`
 
-## ShowCommitsDetail
+Display n most recent commits, one line per commit. n default to 5. Use 0 for complete history.'
 
-`]AcreTools.ShowCommitDetail`
+~~~
+      ]ACRETOOLS.showcommitsummary 5
+440e23b Paul Mansour, 5 hours ago, Release 0.0.10                               
+5cdb273 Paul Mansour, 5 hours ago, Extract Build function from ReleaseNewVersion
+8164456 Paul Mansour, 5 hours ago, Add command SourceCode to display source     
+df63686 Paul Mansour, 25 hours ago, Release 0.0.9                               
+d9f7a7b Paul Mansour, 25 hours ago, Revamp User Command installation    
+~~~
+
+## ShowCommitDetail
+
+`]AcreTools.ShowCommitDetail [n]`
+
+Display n most recent commits in detail. n defaults to 3. Use 0 for complete history.'
+
+~~~
+      ]aCRETOOLS.Showcommitsdetail 3
+commit 440e23b7e070e112a884949403f837917dab3a5b    
+Author: Paul Mansour <paul@carlislegroup.com>      
+Date:   Sun Jul 28 11:26:37 2019 -0400             
+                                                   
+    Release 0.0.10                                 
+                                                   
+M       acre.config                                
+                                                   
+commit 5cdb273675d94488be6ba0bf905d855b53baacdd    
+Author: Paul Mansour <paul@carlislegroup.com>      
+Date:   Sun Jul 28 11:26:19 2019 -0400             
+                                                   
+    Extract Build function from ReleaseNewVersion  
+                                                   
+A       #.CarlisleGroup.AcreTools.Build            
+M       #.CarlisleGroup.AcreTools.ReleaseNewVersion
+                                                   
+commit 8164456e20a006999d218b6ad7a5f4052d238a88    
+Author: Paul Mansour <paul@carlislegroup.com>      
+Date:   Sun Jul 28 11:01:48 2019 -0400             
+                                                   
+    Add command SourceCode to display source       
+                                                   
+A       #.CarlisleGroup.AcreTools.SourceCode       
+M       #.CarlisleGroup.AcreTools.UserCommandList  
+~~~
 
 ## ShowChanges
 
