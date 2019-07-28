@@ -1,8 +1,10 @@
 To make an application a Dyalog User Command application, simply implement three functions in the root space of the primary project:
 
+~~~
 UserCommandList
 UserCommandHelp
 UserCommandRun
+~~~
 
 The arguments and results of these functions are defined by the List, Help and Run functions of the Dyalog User Command framework. (The only exception is that while List is a niladic function, UserCommandList is monadic. 
 
