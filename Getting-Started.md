@@ -17,6 +17,6 @@ Once we have a GitHub repository, we must turn the Acre project into a local rep
       ]ACRETOOLS.addtogithub https://github.com/PaulMansour/MyTest1.git
 ~~~
 
-
+That's it. Now you are ready to add features, put out releases, and manage your project.
 
  
