@@ -41,5 +41,5 @@ AcreTools itself is a user command, so its implementation of these three functio
  }                  
  ~~~
 
-There is no need to implement a .dyalog user command file. This is done for you when build AcreTools builds the application.  The compressed application release artifact will contain both the application folder and .dyalog user command file of the same name. TO install the user command, these two items, the file and the folder, are simply copied into a folder on the user command configuration settings, usually `c:\users\[username]\Documents\MyUCMDs`. That is all there is to it.                                                                   
+There is no need to implement a .dyalog user command file. This is done for you when AcreTools builds the application.  The compressed application release artifact will contain both the application folder and .dyalog user command file of the same name. To install the user command these two items are simply copied into a folder specified in the user command configuration settings, usually `c:\users\[username]\Documents\MyUCMDs`. That is all there is to it.                                                                   
    
