@@ -6,7 +6,7 @@ UserCommandHelp
 UserCommandRun
 ~~~
 
-The arguments and results of these functions are defined by, respectively, the `List`, `Help` and `Run` functions of the Dyalog User Command framework. (The only exception is that while List is a niladic function, UserCommandList is monadic. See the Dyalog User Command documentation for details. 
+The arguments and results of these functions are defined by, respectively, the `List`, `Help` and `Run` functions of the Dyalog User Command framework. (The only exception is that while `List` is a niladic function, `UserCommandList` is monadic. See the Dyalog User Command documentation for details. 
 
 AcreTools itself is a user command, so its implementation of these three functions may be used as a guide: 
 
