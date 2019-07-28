@@ -69,3 +69,10 @@
 ## Version
 
 `]AcreTools.Version`
+
+Returns the AcreTools version number.
+
+~~~
+      ]ACRETOOLS.version
+0.0.9
+~~~
