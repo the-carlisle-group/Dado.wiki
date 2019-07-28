@@ -9,7 +9,8 @@ Most AcreTools commands operate on the **current** project. The current project 
 * [RebaseFeatureBranch](#rebasefeaturebranch)
 * [RebaseContinue](#rebasecontinue)
 * [RunGitCommand](#rungitcommand)
-* [Commit](#commit)
+* [ShowCommitSummary](#showcommitsummary)
+* [ShowCommitDetail](#showcommitdetail)
 * [SourceCode](#sourcecode)
 * [Version](#version)
 
@@ -82,12 +83,8 @@ Display branches of the current project.
 ~~~
 
 
-## ShowCommit
+## ShowCommitSummary
 
-`]AcreTools.ShowCommit`
-
-yShowCommits
- 
 `]AcreTools.ShowCommitSummary [n]`
 
 Display n most recent commits, one line per commit. n default to 5. Use 0 for complete history.'
@@ -108,7 +105,7 @@ d9f7a7b Paul Mansour, 25 hours ago, Revamp User Command installation
 Display n most recent commits in detail. n defaults to 3. Use 0 for complete history.'
 
 ~~~
-      ]aCRETOOLS.Showcommitsdetail 3
+      ]ACRETOOLS.showcommitdetail 3
 commit 440e23b7e070e112a884949403f837917dab3a5b    
 Author: Paul Mansour <paul@carlislegroup.com>      
 Date:   Sun Jul 28 11:26:37 2019 -0400             
