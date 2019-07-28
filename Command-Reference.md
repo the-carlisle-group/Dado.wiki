@@ -1,3 +1,10 @@
+
+* [AddToGitHub](#addtogithub)
+* [CheckOut](#checkout)
+* [Commit](#commit)
+
+
+
 ## AddToGitHub
 
 `]AcreTools.AddToGitHub url`
