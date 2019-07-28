@@ -1,3 +1,4 @@
+Most AcreTools commands operate on a specific project. The project is determined by the current namespace in the session when calling the command. The current namespace may be the root of the project or any subspace of the project.
 
 * [AddToGitHub](#addtogithub)
 * [CheckOut](#checkout)
