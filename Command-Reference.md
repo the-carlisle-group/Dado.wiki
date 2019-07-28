@@ -3,8 +3,15 @@ Most AcreTools commands operate on a specific project. The project is determined
 * [AddToGitHub](#addtogithub)
 * [CheckOut](#checkout)
 * [Commit](#commit)
-
-
+* [NewFeatureBranch](#newfeaturebranch)
+* [MergeFeatureBranch](#mergefeaturebranch)
+* [ReleaseNewVersion](#releasenewversion)
+* [RebaseFeatureBranch](#rebasefeaturebranch)
+* [RebaseContinue](#rebasecontinue)
+* [RunGitCommand](#rungitcommand)
+* [Commit](#commit)
+* [SourceCode](#sourcecode)
+* [Version](#version)
 
 ## AddToGitHub
 
