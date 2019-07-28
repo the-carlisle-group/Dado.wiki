@@ -76,7 +76,7 @@ Most AcreTools commands operate on a specific project. The project is determined
 
 ## SourceCode
 
-`]AcreTools.SourceCode command
+`]AcreTools.SourceCode command`
 
 Display the source code of the command (or any command sub-function)
 
