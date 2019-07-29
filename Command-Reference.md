@@ -87,7 +87,7 @@ Display branches of the current project.
 
 `]AcreTools.ShowCommitSummary [n]`
 
-Display n most recent commits, one line per commit. n default to 5. Use 0 for complete history.'
+Display n most recent commits, one line per commit. n default to 10. Use 0 for complete history.'
 
 ~~~
       ]ACRETOOLS.showcommitsummary 5
@@ -102,7 +102,7 @@ d9f7a7b Paul Mansour, 25 hours ago, Revamp User Command installation
 
 `]AcreTools.ShowCommitDetail [n]`
 
-Display n most recent commits in detail. n defaults to 3. Use 0 for complete history.'
+Display n most recent commits in detail. n defaults to 1. Use 0 for complete history.'
 
 ~~~
       ]ACRETOOLS.showcommitdetail 3
