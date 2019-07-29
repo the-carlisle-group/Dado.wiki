@@ -143,7 +143,7 @@ Display all uncommitted and committed changed items on the current branch of the
 
 `]AcreTools.ShowHistory item`
 
-Display the function history. Item may be the fully qualified path 
+Display the function history. Item may be the fully qualified path or the simple name of an item in the current namespace. 
 
 ## ShowProjects
 
