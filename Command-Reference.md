@@ -143,6 +143,15 @@ M       #.CarlisleGroup.AcreTools.UserCommandList
 
 Display all uncommitted and committed changed items on the current branch of the current project as compared to the master branch. In other words, show all items that you have changed since creating the feature branch. 
 
+~~~
+      ]ACRETOOLS.showchanges 
+Project/Branch: AcreTools/feature/WIP         
+Uncommitted Changes:                          
+ {none}                                       
+Committed Changes:                            
+ M  #.CarlisleGroup.AcreTools.UserCommandList 
+~~~
+
 ## ShowHistory
 
 `]AcreTools.ShowHistory item`
