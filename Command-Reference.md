@@ -188,6 +188,20 @@ Display the function history. Item may be the fully qualified path or the simple
 
 `]AcreTools.ShowProjects`
 
+Display all open projects, their current branch, and the number of committed and uncommitted changes on the branch.
+
+~~~
+      ]ACRETOOLS.showprojects                                                                       
+ Project        Branch       UC  CC 
+ -------        ------       --  -- 
+ Rumba          master        0   0 
+ XL2APL         master        0   0 
+ CashFlow       master        0   0 
+ FlipDB         feature/WIP   0   0 
+ FlipDBDesktop  feature/WIP   8   0 
+ AcreTools      feature/WIP   0   0  
+~~~
+
 ## ShowTags
 
 `]AcreTools.ShowTags`
