@@ -9,8 +9,11 @@ Most AcreTools commands operate on the **current** project. The current project 
 * [RebaseFeatureBranch](#rebasefeaturebranch)
 * [RebaseContinue](#rebasecontinue)
 * [RunGitCommand](#rungitcommand)
+* [ShowChanges](#showchanges)
 * [ShowCommitSummary](#showcommitsummary)
 * [ShowCommitDetail](#showcommitdetail)
+* [ShowHistory](#showhistory)
+* [ShowProjects](#showprojects)
 * [SourceCode](#sourcecode)
 * [Version](#version)
 
@@ -201,10 +204,6 @@ Display all open projects, their current branch, and the number of committed and
  FlipDBDesktop  feature/WIP   8   0 
  AcreTools      feature/WIP   0   0  
 ~~~
-
-## ShowTags
-
-`]AcreTools.ShowTags`
 
 ## SourceCode
 
