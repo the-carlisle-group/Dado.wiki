@@ -145,6 +145,45 @@ Display all uncommitted and committed changed items on the current branch of the
 
 Display the function history. Item may be the fully qualified path or the simple name of an item in the current namespace. 
 
+~~~
+      ]ACRETOOLS.ShowHistory 'GetBlock'
+ 
+ Paul Mansour  2019-02-08 14:03:39 -0500 M 88210a7                              
+--------------------------------------------------------------------------------
+ GetBlock←{                                                                     
+     p←⍵                                                                        
+     bs←p.WorkbookInfo.BlockSize                                                
+     s←bs⌊p.Length-p.Start                                                      
+     c←p.SheetData[p.Start+⍳s]                                                  
+     n←6+¯1↑⍸'</row>'⍷c                                                         
+     n=6:''                                                                     
+     p.Start+←n                                                                 
+     n↑c                                                                        
+ }                                                                              
+                                                                                
+ Paul Mansour  2019-01-31 09:58:23 -0500 M 08edff4                              
+--------------------------------------------------------------------------------
+ GetBlock←{                                                                     
+     p←⍵                                                                        
+     bs←p.WorkbookInfo.BlockSize                                                
+     s←bs⌊p.Length-p.Start                                                      
+     c←p.SheetData[p.Start+⍳s]                                                  
+     n←6+¯1↑⍸'</row>'⍷c                                                         
+     p.Start+←n                                                                 
+     n↑c                                                                        
+ }                                                                              
+                                                                                
+ Paul Mansour  2019-01-29 14:35:05 -0500 A d52de37                              
+--------------------------------------------------------------------------------
+ GetBlock←{                                                                     
+     p←⍵                                                                        
+     s←p.BlockSize⌊p.Length-p.Start                                             
+     c←p.SheetData[p.Start+⍳s]                                                  
+     n←6+¯1↑⍸'</row>'⍷c                                                         
+     p.Start+←n                                                                 
+     n↑c                                                                        
+ }                    
+~~~
 ## ShowProjects
 
 `]AcreTools.ShowProjects`
