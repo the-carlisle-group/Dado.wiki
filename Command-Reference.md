@@ -1,7 +1,7 @@
 Most AcreTools commands operate on the **current** project. The current project is determined by the current namespace in the session when calling the command. The current namespace may be the root of the project or any subspace of the project.
 
 * [AddToGitHub](#addtogithub)
-* [CheckOut](#checkout)
+* [Checkout](#checkout)
 * [Commit](#commit)
 * [NewFeatureBranch](#newfeaturebranch)
 * [MergeFeatureBranch](#mergefeaturebranch)
@@ -24,9 +24,9 @@ Most AcreTools commands operate on the **current** project. The current project 
 
 Enhances the current project into a Git repository and imports it into the new, empty GitHub repository at the URL. 
 
-## CheckOut
+## Checkout
 
-`]AcreTools.CheckOut branch`
+`]AcreTools.Checkout branch`
 
 Checks out a branch. 
 
