@@ -11,13 +11,21 @@ In addition, AcreTools has built in support for applications (like AcreTools!) t
 And one more thing: AcreTools provides a startup framework for initializing the Dyalog session. 
 
 ## Installation
-Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab. This contains the user command file `AcreTools.dyalog` and a supporting folder named `AcreTools`.  To install, simply copy these two items to an appropriate location. This file and folder must be placed where your Dyalog session looks for user command files (or you can place it anywhere and change your configuration settings accordingly). The easiest thing to do is to place this file and folder in:
+Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab. This contains the user command file `AcreTools.dyalog` and a supporting folder named `AcreTools`, which in turn contains an install.dws file.  
+
+To install, simply copy these two items to an appropriate location, and then load the Install.dws and save your session.
+
+> Note: The Install.dws process will simply place a small function in []SE and set it as a callback to the session Create event. By default, Dyalog does not use the Create event. If you are already using the session create event, you may want to re-consider installation. 
+
+This file and folder must be placed where your Dyalog session looks for user command files (or you can place it anywhere and change your configuration settings accordingly). The easiest thing to do is to place this file and folder in:
 
 ~~~
 c:/users/[username]/Documents/MyUCMDs
 ~~~
 
-which should already be in the search path in your Dyalog session. Restart APL and you should see the AcreTools commands. If not, verify the user command configuration settings are pointing to the proper location.
+which should already be in the search path in your Dyalog session. 
+
+Restart APL and you should see the AcreTools commands. If not, verify the user command configuration settings are pointing to the proper location.
 
 To update an existing installation, simply overwrite the existing file and folder. You may need to run ]Ureset from the Dyalog session to see new commands.
 
