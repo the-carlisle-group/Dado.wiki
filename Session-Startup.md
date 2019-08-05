@@ -4,9 +4,14 @@ AcreTools provides a mechanism for executing code at the beginning of an APL ses
 
 AcreTools will process zero or more session startup files when APL is started. A **session startup file** is simply a scripted namespace in a .dyalog text file. On startup, each namespace is fixed anonymously, and then if the namespace contains a function named **OnSessionStart**, this function is executed. Note that this function does not have to exist for the startup file to have an effect. The simple fixing of a scripted namespace may have serious intended (or otherwise) side effects (for example: #.⎕IO←1).
 
-AcreTools enhances each startup namespace with two items at fix-time. Both of these should be considered reserved names. **SourceFile** is a variable containing the name of the source file. This is useful for finding resources related to the startup file. **Include** is a function that takes another session startup file name as an argument and returns a reference to the namespace. This means that any session startup file can take advantage of any code in any other session startup file. The session startup file **System.dyalog** contains common startup utilities and thus often the first line in an OnSessionStart function is:
+AcreTools enhances each startup namespace with two items at fix-time. Both of these should be considered reserved names. **SourceFile** is a variable containing the name of the source file. This is useful for finding resources related to the startup file. **Include** is a function that takes another session startup file name as an argument and returns a reference to the namespace. This means that any session startup file can take advantage of any code in any other session startup file. The session startup file **System.dyalog** contains common startup utilities and thus often the first line For example, the OnSessionStart function for AcreTools itself is:
 
-      s←Include 'System'
+~~~
+      OnSessionStart←{
+         s←Include 'System'
+         s.LoadAcreToolsApplication SourceFile
+       }
+~~~
 
 The order in which session startup files are processed within a given folder may be assumed to be the order in which ⎕NINFO returns results. However, the Include function can be used to guarantee that the OnSessionStartup function of one startup file runs before another.
 
