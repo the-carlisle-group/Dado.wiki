@@ -6,7 +6,9 @@ AcreTools defines a **package** and an **application**, building on the concept 
 
 AcreTools also, and perhaps most importantly, defines and implements **AcreFlow** a very simple Git workflow. AcreFlow is specifically designed for small APL development teams. AcreFlow provides "one-click" releases, handling release notes, generation of all release artifacts, the drafting of a GitHub release, and uploading all assets to GitHub.
 
-In addition, AcreTools has built in support for applications (like AcreTools!) that are themselves User Commands. 
+In addition, AcreTools has built in support for applications (like AcreTools!) that are themselves User Commands.
+
+And one more thing: AcreTools provides a startup framework for initializing the Dyalog session. 
 
 ## Installation
 Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab. This contains the user command file `AcreTools.dyalog` and a supporting folder named `AcreTools`.  To install, simply copy these two items to an appropriate location. This file and folder must be placed where your Dyalog session looks for user command files (or you can place it anywhere and change your configuration settings accordingly). The easiest thing to do is to place this file and folder in:
