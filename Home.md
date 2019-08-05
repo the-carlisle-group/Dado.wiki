@@ -13,6 +13,8 @@ And one more thing: AcreTools provides a startup framework for initializing the 
 ## Installation
 Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab. This contains the user command file `AcreTools.dyalog` and a supporting folder named `AcreTools`, which in turn contains an install.dws file.  
 
+> Important! Unblock this zip file before extracting by editing the file properties and clicking "unblock"
+
 To install, simply copy these two items to an appropriate location, and then load the Install.dws and save your session.
 
 > Note: The Install.dws process will simply place a small function in []SE and set it as a callback to the session Create event. By default, Dyalog does not use the Create event. If you are already using the session create event, you may want to re-consider installation. 
@@ -30,6 +32,7 @@ Restart APL and run ]ureset. You should see the AcreTools commands. If not, veri
 > Note: AcreTools must be place in the *first* path specified in the user command folder configuration settings. 
 
 To update an existing installation, simply overwrite the existing file and folder. You may need to run ]Ureset from the Dyalog session to see new commands.
+
 
 ### Installation Dependencies
 
