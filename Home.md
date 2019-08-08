@@ -15,7 +15,7 @@ Download the [latest version](https://github.com/the-carlisle-group/AcreTools/re
 
 > Important! Unblock this zip file before extracting by editing the file properties and clicking "unblock"
 
-Create a new folder anywhere and extract the contents of the zip archive into this new folder.    
+Create a new folder anywhere of any name (for example c:\AcreToolsStartup) and extract the contents of the zip archive into this new folder.    
 This new folder you just created is called the **AcreTools Startup Folder**.
 It should now contain an **install.dws** file, and various other files and folders.
 
