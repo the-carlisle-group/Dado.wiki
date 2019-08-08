@@ -11,29 +11,18 @@ In addition, AcreTools has built in support for applications (like AcreTools!) t
 And one more thing: AcreTools provides a startup framework for initializing the Dyalog session. 
 
 ## Installation
-Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab. This contains the user command file `AcreTools.dyalog` and a supporting folder named `AcreTools`, which in turn contains an install.dws file.  
+Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab.    
 
 > Important! Unblock this zip file before extracting by editing the file properties and clicking "unblock"
 
-To install, simply copy these two items to an appropriate location, and then load the Install.dws and save your session.
+Create a new folder anywhere and extract the contents of the zip archive into this new folder.    
+This new folder you just created is called the **AcreTools Startup Folder**.
+It should now contain an **install.dws** file, and various other files and folders.
 
-> Note: The Install.dws process will simply place a small function in []SE and set it as a callback to the session Create event. By default, Dyalog does not use the Create event. If you are already using the session create event, you may want to re-consider installation. 
+> If you are updating an existing installation, simply copy/paste into the existing folder, overwriting files with the same name.
 
-This file and folder must be placed where your Dyalog session looks for user command files (or you can place it anywhere and change your configuration settings accordingly). The easiest thing to do is to place this file and folder in:
-
-~~~
-c:/users/[username]/Documents/MyUCMDs
-~~~
-
-which should already be in the search path in your Dyalog session.
-
-Restart APL and run ]ureset. You should see the AcreTools commands. If not, verify the user command configuration settings are pointing to the proper location.
-
-> Note: AcreTools must be place in the *first* path specified in the user command folder configuration settings. 
-
-To update an existing installation, simply overwrite the existing file and folder. You may need to run ]Ureset from the Dyalog session to see new commands.
-
-
+Open the install.dws workspace and run `Install 0`. This alters your session. You can save the session to make the install permanent. You can also restore your session to the Dyalog defaults by running `Uninstall 0`
+ 
 ### Installation Dependencies
 
 AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password.
