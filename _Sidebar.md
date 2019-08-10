@@ -5,6 +5,7 @@
   * [Project Namespace Structure](Project-Namespace-Structure)
   * [Project Folder Structure](Project-Folder-Structure)
   * [Project Configuration File](Project-Configuration-File)
+  * [Project Libraries](Project-Libraries)
   * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
