@@ -8,7 +8,7 @@ AcreTools also, and perhaps most importantly, defines and implements **AcreFlow*
 
 In addition, AcreTools has built in support for applications (like AcreTools!) that are themselves User Commands.
 
-And one more thing: AcreTools provides a startup framework for initializing the Dyalog session. 
+And one more thing: AcreTools provides a startup framework for initializing the Dyalog session, and a complete replacement of the Dyalog User Command Framework. 
 
 ## Installation
 Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab.    
