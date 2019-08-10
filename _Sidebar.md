@@ -1,8 +1,10 @@
 * [Home](Home)
 
+
 * Projects, Packages, and Applications
-  * [What is a Package?](What-is-a-Package?)
-  * [What is an Application?](What-is-an-Application?)
+  * [Projects](Projects)
+  * [Packages](Packages)
+  * [Application](Applications)
 
 * AcreFlow
   * [Introduction](AcreFlow-Introduction)
