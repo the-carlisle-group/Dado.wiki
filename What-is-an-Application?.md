@@ -20,9 +20,9 @@ The application folder is /FlipDBDesktop, which contains the workspace FlipDBDes
 
 There is nothing more to an application folder. 
 
-By itself, it is only useful to programmers or users with Dyalog APL; they can open the application workspace and use the application. They might be presented with a GUI or just some notes in the session.
+By itself, it is only useful to programmers or users with Dyalog APL; they can open the application workspace and use the application interactively. They might be presented with a GUI or just some notes in the session. In addition they might use the application in their own application. 
 
-Typically, however, the application folder is used by some additional install routine, in a runtime environment.
+Alternatively, the application folder is used by some additional install routine, in a runtime environment to deliver an end user Windows application, for example.
 
 An installed Windows application, for example, might look like this:
 
