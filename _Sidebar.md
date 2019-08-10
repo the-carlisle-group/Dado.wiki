@@ -1,5 +1,5 @@
 * [Home](Home)
-
+* [Session Startup](Session-Startup) 
 
 * Projects, Packages, and Applications
   * [Projects](Projects)
@@ -7,6 +7,7 @@
   * [Project Folder Structure](Project-Folder-Structure)
   * [Packages](Packages)
   * [Applications](Applications)
+  * [User Command Apps](User-Command-Apps)
 
 * AcreFlow
   * [Introduction](AcreFlow-Introduction)
