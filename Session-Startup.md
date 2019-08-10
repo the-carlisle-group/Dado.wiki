@@ -17,9 +17,6 @@ AcreTools enhances each startup namespace with two items at fix-time. Both of th
 
 The order in which session startup files are processed within a given folder may be assumed to be the order in which ⎕NINFO returns results. However, the Include function can be used to guarantee that the OnSessionStartup function of one startup file runs before another.
 
-AcreTools searches for startup session files in the first User Command source folder specified under options/settings from the session menu. User Command source folders subsequent to the first are ignored. Unlike the User Command framework, subfolders are not searched.
+AcreTools searches for startup session files in the **session startup folder**. Any .dyalog file found in this folder is considered to be a startup file. Unlike the Dyalog User Command framework, however, subfolders are **not** searched.
 
-A file can be both a user command file and a startup session file. For user commands that require some type of initialization, it is convenient to enhance a user command file by adding an OnSessionStart function. 
-
-> Note that for user command files that have an OnSessionStart function, it is possible that when you 
-> change any user command file, the user command will attempt to initialize before the OnSessionStart function is executed. This is due to the fact that when a session is started, the session WorkspaceLoaded event is fired before the session Create event.  If your user command giver an error on startup, simply run  ]ureset, and it should work until any further user command changes.
+A file can be both a user command file and a startup session file. For user commands that require some type of initialization, it is convenient to enhance a user command file by adding an OnSessionStart function.
