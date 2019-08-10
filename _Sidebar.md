@@ -3,8 +3,10 @@
 
 * Projects, Packages, and Applications
   * [Projects](Projects)
+  * [Project Namespace Structure](Project-Namespace-Structure)
+  * [Project Folder Structure](Project-Folder-Structure)
   * [Packages](Packages)
-  * [Application](Applications)
+  * [Applications](Applications)
 
 * AcreFlow
   * [Introduction](AcreFlow-Introduction)
