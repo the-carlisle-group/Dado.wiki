@@ -9,6 +9,7 @@
   * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
+  * [Distribution](Distribution)
 * AcreFlow
   * [Introduction](AcreFlow-Introduction)
   * [Adding a Feature](AcreFlow-Adding-a-Feature)
