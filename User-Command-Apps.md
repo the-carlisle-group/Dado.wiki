@@ -1,9 +1,9 @@
-To make an application a Dyalog User Command application, simply implement three functions in the root space of the primary project:
+To make an Acre project a Dyalog User Command application, create a root level namespace name **UCMD** and implement three functions in this space:
 
 ~~~
-UserCommandList
-UserCommandHelp
-UserCommandRun
+List
+Help
+Run
 ~~~
 
 The arguments and results of these functions are defined by, respectively, the `List`, `Help` and `Run` functions of the Dyalog User Command framework. (The only exception is that while `List` is a niladic function, `UserCommandList` is monadic. See the [Dyalog User Command documentation](http://docs.dyalog.com/17.0/User%20Commands%20User%20Guide.pdf) for details. 
