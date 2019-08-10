@@ -9,6 +9,9 @@ In order to build a package from a project, we need to know what APL code is nee
 
 The **DevelopmentSpaces** parameter specifies a list of one or more top-level namespaces that are not distributed in the package. 
 
+## Package vs Application
+In ideal world, with a proper package manager that managed dependencies and versions, if you wanted to use a package, you would just download it, and the package manager would automatically download all the proper versions of the dependent packages. Your application could have multiple versions of packages if necessary, and no duplication of common dependent versions of packages.  
 
+Unfortunately such a world or package manager does not exist. Thus, an AcreTools package does not offer much over a project; if you want to use a package, you must also download and manage the proper versions of its dependent packages. To mitigate this, use an application in your project rather a package. This has certain advantages. The application contains a single workspace with all the dependent package code already fixed. This entire workspace is loaded into a single encapsulated  
 
  
