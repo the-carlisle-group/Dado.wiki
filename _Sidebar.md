@@ -1,14 +1,15 @@
 * [Home](Home)
+
+* Projects, Packages, and Applications
+  * [What is a Package?](What-is-a-Package?)
+  * [What is an Application?](What-is-an-Application?)
+
 * AcreFlow
   * [Introduction](AcreFlow-Introduction)
-  * [Item types and File types](Item-types-and-File-types)
-  * [APL Array Notation](APL-Array-Notation)
-  * [Item Names and File Names](Item-Names-and-File-Names)
-  * [The Project Configuration File](The-Project-Configuration-File)
-  * [Local Change History](Local-Change-History)
-  * [Quick Reference](Quick-Reference)
-  * [GitHub and Acre Desktop](GitHub-and-Acre-Desktop)
-* Misc
-  * [Advanced features](Advanced-features)
-  * [Session Options](Session-Options)
+  * [Adding a Feature](AcreFlow-Adding-a-Feature)
+  * [Releasing a New Version](AcreFlow-Releasing-a-New-Version)
+  * [Handling Merge Conflicts](AcreFlow-Handling-Merge-Conflicts)
+  * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
+  * [Best Practices](AcreFlow-Best-Practices)
+
 * [Command Reference](Command-Reference)
