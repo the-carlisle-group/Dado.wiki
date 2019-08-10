@@ -11,7 +11,7 @@ The arguments and results of these functions are defined by, respectively, the `
 AcreTools itself is a user command, so its implementation of these three functions may be used as a guide: 
 
 ~~~
-      ]aCRETOOLS.sourcecode 'UserCommandList'
+      ]aCRETOOLS.sourcecode 'List'
  UserCommandList←{                                                            
      c←⊂'AddToGitHub' 'Add project to GitHUb'                                 
      c,←⊂'Commit' 'Commit changes to feature branch'                          
@@ -41,5 +41,5 @@ AcreTools itself is a user command, so its implementation of these three functio
  }                  
  ~~~
 
-There is no need to implement a .dyalog user command file. This is done for you when AcreTools builds the application.  The compressed application release artifact will contain both the application folder and .dyalog user command file of the same name. To install the user command these two items are simply copied into a folder specified in the user command configuration settings, usually `c:\users\[username]\Documents\MyUCMDs`. That is all there is to it.                                                                   
+There is no need to implement a .dyalog user command file. This is done for you when AcreTools builds the application.  The compressed application release artifact will contain both the application folder and .dyalog startup (user command file) of the same name. To install the user command simply copy these two items are simply copied into the **session startup folder**. That is all there is to it.                                                                   
    
