@@ -13,7 +13,7 @@
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
   * [Distribution](Distribution)
-* AcreFlow
+* AcreFlow: A Git Workflow
   * [Introduction](AcreFlow-Introduction)
   * [Adding a Feature](AcreFlow-Adding-a-Feature)
   * [Releasing a New Version](AcreFlow-Releasing-a-New-Version)
