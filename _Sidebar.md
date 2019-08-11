@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
+* [Command Reference](Command-Reference)
 * [Session Startup](Session-Startup) 
 * Projects, Packages, and Applications
   * [Projects](Projects)
@@ -19,4 +20,3 @@
   * [Handling Merge Conflicts](AcreFlow-Handling-Merge-Conflicts)
   * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
   * [Best Practices](AcreFlow-Best-Practices)
-* [Command Reference](Command-Reference)
