@@ -1,4 +1,4 @@
-* [Home](Home)
+* [About](About)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
 * [Session Startup](Session-Startup) 
