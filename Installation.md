@@ -7,8 +7,8 @@ It should now contain an **install.dws** file, and various other files and folde
 
 > If you are updating an existing installation, simply copy/paste into the existing folder, overwriting files with the same name.
 
-Open the install.dws workspace and run `Install 0`. This alters your session. You can save the session to make the install permanent. You can also restore your session to the Dyalog defaults by running `Uninstall 0`
- 
+Open the install.dws workspace and run `Install 0`. This alters your session. You can save the session to make the install permanent, or you can just quit APL and your previous settings will be restored. You can also restore your session to the Dyalog defaults by running `Uninstall 0`.  You can install/uninstall repeatedly during an APL session. 
+
 ### Installation Dependencies
 
 AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password.
