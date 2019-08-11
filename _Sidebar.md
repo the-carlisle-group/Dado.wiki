@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Installation](Installation)
 * [Getting Started](Getting-Started)
 * [Session Startup](Session-Startup) 
 * Projects, Packages, and Applications
