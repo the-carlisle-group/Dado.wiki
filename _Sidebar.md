@@ -2,7 +2,6 @@
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
 * [Command Reference](Command-Reference)
-* [Session Startup](Session-Startup) 
 * Projects, Packages, and Applications
   * [Projects](Projects)
   * [Project Namespace Structure](Project-Namespace-Structure)
