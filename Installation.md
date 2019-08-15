@@ -1,3 +1,5 @@
+AcreTools includes Acre, so there is no need to install Acre separately.
+
 Download the [latest version](https://github.com/the-carlisle-group/AcreTools/releases/latest) `AcreTools-Application-[x.y.z].zip` from the releases tab.    
 
 > Important! Unblock this zip file before extracting by editing the file properties and clicking "unblock"
