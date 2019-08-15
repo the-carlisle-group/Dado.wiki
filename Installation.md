@@ -2,9 +2,11 @@ Download the [latest version](https://github.com/the-carlisle-group/AcreTools/re
 
 > Important! Unblock this zip file before extracting by editing the file properties and clicking "unblock"
 
-The contents of the zip archive is a single folder named `AcreTools`. Extract and copy this folder to any convenient place. Note the location; add this path to the user command source folders in your APL session configuration.
+The contents of the zip archive is a single folder named `AcreTools`. Extract and copy this folder to any convenient place. Note the location; add this path to the user command source folders in your APL session configuration. 
 
-> If you are updating an existing installation, simply copy/paste over the existing folder.
+> If you already have a convenient folder that is in your list of user command source folders, you may just drop the `AcreTools` folder in there.  
+
+To update an existing installation, simply copy/paste over the existing folder.
 
 ### Installation Dependencies
 
