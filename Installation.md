@@ -10,7 +10,7 @@ The contents of the zip archive is a single folder named `AcreTools`. Extract an
 
 To update an existing installation, simply copy/paste over the existing folder.
 
-> If you are in the habit of saving your session file, then AcreDesktop may have a stale copy `⎕SE` that prevents the loading of the new version. If this is the case, simply `)erase  ⎕SE.AcreTools  ⎕SE.zApps` and save your session file again.
+> If you are in the habit of saving your session file, then AcreDesktop may have a stale copy in `⎕SE` that prevents the loading of the new version. If this is the case, simply `)erase  ⎕SE.AcreTools  ⎕SE.zApps` and save your session file again.
 
 ### Installation Dependencies
 
