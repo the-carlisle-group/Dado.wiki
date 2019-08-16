@@ -2,7 +2,7 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 
 
-1. **Dependencies**: A list of dependent projects. 
+1. **Dependencies**: A list of dependent projects. (This is same as the `Open` parameter, which is deprecated)
  
 1. **DevelopementSpaces** A list of top level namespaces that are not needed for packages.
 
