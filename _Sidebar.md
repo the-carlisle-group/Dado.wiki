@@ -6,7 +6,7 @@
   * [Projects](Projects)
   * [Project Namespace Structure](Project-Namespace-Structure)
   * [Project Folder Structure](Project-Folder-Structure)
-  * [Project Configuration File](Project-Configuration-File)
+  * [Project Configuration File](The-Project-Configuration-File)
   * [Project Libraries](Project-Libraries)
   * [Packages](Packages)
   * [Applications](Applications)
