@@ -14,5 +14,9 @@ To update an existing installation, simply copy/paste over the existing folder.
 
 ### Installation Dependencies
 
-AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password.
+AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password. 
+
+You will also need a GitHub **personal access token**, which you should be able to get here:
+
+> https://github.com/settings/tokens  
  
