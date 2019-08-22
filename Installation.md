@@ -14,13 +14,13 @@ To update an existing installation, simply copy/paste over the existing folder.
 
 ### Installation Dependencies
 
-AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password. 
+AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password. One of the easiest ways to get  this is to install [GitHub Desktop](https://desktop.github.com/).
 
-In order to do releases on automated releases on GitHub you will also need a GitHub **personal access token**, which you should be able to get here:
+In order to produce GitHub releases from your desktop, you will also need a GitHub **personal access token**, which you should be able to get here:
 
 > https://github.com/settings/tokens  
 
-This 49 character code should be placed in a text file named **GitHubToken.txt** and then 
+This 49 character code should be placed in a text file named **GitHubToken.txt**. Then place this file in your library folder (the parent or grandparent of your project folder). **Do not** place this file in a project folder. 
 
 
  
