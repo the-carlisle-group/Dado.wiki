@@ -16,6 +16,8 @@ Create a namespace and throw in a function or two, (or use an existing namespace
       ]AcreTools.CreateProject c:\APLProjects\PaulMansour\MyProject  #.MyProject
 ~~~
 
+> Note: You should create and you must open projects using AcreTools rather than Acre.  
+
 A newly created Acre project knows nothing of Git or GitHub. We must now create a repository on GitHub, turn the Acre project into a Git repository, and then push the local repository up to GitHub. 
 
 ### 3. Create a Repository on GitHub
