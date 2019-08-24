@@ -9,7 +9,7 @@ Create a folder to hold projects, and then one or more subfolders below that to 
 /APLProjects/PaulMansour
 ~~~~
   
-### 1. Create a Project
+### 2. Create a Project
 Create a namespace and throw in a function or two, (or use an existing namespace with some existing code), and create a new project:  
 
 ~~~
@@ -18,14 +18,14 @@ Create a namespace and throw in a function or two, (or use an existing namespace
 
 A newly created Acre project knows nothing of Git or GitHub. We must now create a repository on GitHub, turn the Acre project into a Git repository, and then push the local repository up to GitHub. 
 
-### 2. Create a Repository on GitHub
+### 3. Create a Repository on GitHub
 Go to GitHub and create a new repository. Use the same name for the repository as your Acre project. Decide if it should be public or private. Feel free to add a ReadMe and/or a Licence file (don't worry, you can add them later too), but DO NOT add a .gitIgnore file. AcreTools will handle the .gitignore file for you.  Note the URL of your new repository. It will look something like:
 
 ~~~
 https://github.com/PaulMansour/MyProject.git
 ~~~
 
-### 3. Push the Project to GitHub
+### 4. Push the Project to GitHub
 
 Once we have a GitHub repository, we must turn the Acre project into a local repository and push it up to GitHub using the AddToGitHub command which takes the URL noted above as an argument:
 
