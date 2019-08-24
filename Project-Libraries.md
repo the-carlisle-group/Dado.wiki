@@ -11,4 +11,6 @@ All projects should be stored under a common folder, grouped by company or autho
 
 Thus the local folder structure mimics the GitHub URL structure.
 
-In this example, `APLProjects` is the **project library folder** and `/APLProjects/CarlisleGroup` is an  **author folder**.  Below an author folder is one or more **project folders**. 
+In this example, `APLProjects` is the **library folder** and `/APLProjects/CarlisleGroup` is an  **author folder**.  Below an author folder is one or more **project folders**. 
+
+A GitHub **personal access token** should be placed in file named 'GitHubToken.txt' that is located either in an author folder or in the library folder. AcreTools looks first in the author folder and then in library folder when searching for this file.
