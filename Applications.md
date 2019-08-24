@@ -43,4 +43,4 @@ In this case, the FlipDBDesktop folder is the Acre application folder. This stru
 
 ## Application Configuration Parameters
 
-The **ApplicationStartup** parameter is an expression that is executed on loading the application workspace. 
+The **OnApplicationStartup** parameter is an expression that is executed on loading the application workspace. 
