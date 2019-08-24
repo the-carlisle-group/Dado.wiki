@@ -4,7 +4,6 @@
 * [Command Reference](Command-Reference)
 * Projects, Packages, and Applications
   * [Projects](Projects)
-  * [Project Folder Structure](Project-Folder-Structure)
   * [Project Configuration File](The-Project-Configuration-File)
   * [Project Libraries](Project-Libraries)
   * [Packages](Packages)
