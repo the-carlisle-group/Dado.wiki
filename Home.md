@@ -6,7 +6,7 @@ AcreTools defines a **package** and an **application**, building on the concept 
 
 AcreTools implements dependency management, and the automatic retrieval of dependent packages, and may thus function as a package management system.  Acre provides a framework for exposing an API for a project, and a technique for cross-project calls into the API that avoids both relative and absolute paths.
 
-AcreTools also, and perhaps most importantly, defines and implements **AcreFlow** a very simple Git workflow. AcreFlow is specifically designed for small APL development teams. AcreFlow provides "one-click" releases, handling release notes, generation of all release artifacts, the drafting of a GitHub release, and uploading all assets to GitHub.
+AcreTools also defines and implements **AcreFlow** a very simple Git workflow. AcreFlow is specifically designed for small APL development teams. AcreFlow provides "one-click" releases, handling release notes, generation of all release artifacts, the drafting of a GitHub release, and uploading all assets to GitHub.
 
 In addition, AcreTools has built-in support for applications (like AcreTools!) that are themselves User Commands.
 
