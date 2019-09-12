@@ -16,7 +16,7 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
 
-1. **GitHubAccount** The GitHub owner, used when creating releases and uploading assets on GitHub.
+1. **DyalogVersion**:  The minimum Dyalog version required for the Project.  
 
 
 
