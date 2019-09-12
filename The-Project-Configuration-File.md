@@ -1,6 +1,11 @@
 AcreTools supports additional parameters in the acre project configuration file:
 
-1. **Dependencies**: A list of dependent projects. (This is same as the original Acre `Open` parameter, which is deprecated).
+1. **Dependencies**: An array of objects, where each object contains:
+
+   **group**: 
+   **name**:
+   **alias**: 
+   **inject**: May be "none", "root", or "all" where _none_ indicates that no reference to the API is provided, "root" "indicates that a reference should be provided in the project root only, and "all" indicates that a reference should be provided  
 
 1. **Aliases**: A list of names that corresponds to `Dependencies`, by which the API of each dependent project may be accessed in the parent project. If a name is empty then alias defaults to the dependent project name.
 
@@ -10,13 +15,13 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **DevelopementSpaces** A list of top level namespaces that are not needed for packages.
 
-1. **OnRelease**: A callback function that is executed by the ReleaseNewVersion function. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts
+1. **onRelease**: A callback function that is executed by the ReleaseNewVersion function. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts
 
-1. **OnApplicationStartup**: A callback function assigned to ⎕LX in the application workspace. 
+1. **onApplicationStartup**: A callback function assigned to ⎕LX in the application workspace. 
 
-1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
+1. **version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
 
-1. **DyalogVersion**:  The minimum Dyalog version required for the Project.  
+1. **dyalogVersion**:  The minimum Dyalog version required for the Project.  
 
 
 
