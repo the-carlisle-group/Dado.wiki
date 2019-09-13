@@ -11,7 +11,7 @@ AcreTools supports additional parameters in the acre project configuration file:
    * **projectSpace**: the fully qualified namespace path of the the project. 
 This defaults to `#.[group].[name]_[major].[minor].[patch].` For example: `#.CarlisleGroup.Rumba_1_2_3`  
    
-   * **alias**: The name by which the API is referenced in the parent project.  
+   * **alias**: The name by which the API is referenced in the parent project.  This defaults to `[name]`
 
    * **inject**: May be "none", "root", or "all" where _none_ indicates that no reference to the API is provided, "root" "indicates that a reference should be provided in the project root only, and "all" indicates that a reference should be provided in the root space and every subspace of the parent project.
 
