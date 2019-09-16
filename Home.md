@@ -1,3 +1,5 @@
+> NB! AcreTools is being completely redesigned this week, the week of September 16th! Avoid downloading and getting started this week until redesign is complete. 
+
 ## About
 
 AcreTools is a collection of User Commands (and also an API accessible via `⎕SE.AcreTools`) for working with Acre projects and Git (and GitHub).
