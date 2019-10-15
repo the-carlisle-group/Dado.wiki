@@ -1,3 +1,5 @@
+> NB. As of now, October 15th, the wiki it totally out of date with respect to the code.  
+
 ## About
 
 AcreTools is a collection of User Commands (and also an API accessible via `⎕SE.AcreTools`) for working with Acre projects and Git (and GitHub).
