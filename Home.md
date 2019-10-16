@@ -1,4 +1,4 @@
-> NB. As of now, October 15th, the wiki it totally out of date with respect to the code.  
+> NB. As of now, October 15th, the wiki is totally out of date with respect to the code.  
 
 ## About
 
