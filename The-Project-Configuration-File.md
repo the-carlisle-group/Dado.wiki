@@ -6,8 +6,7 @@ AcreTools supports additional parameters in the acre project configuration file:
 
    * **Version**: the version of the dependent project. For example: "1.2.3"
 
-   * **ProjectSpace**: the fully qualified namespace path of the the project. 
-This defaults to a root name constructed from the URL. For example:   
+   * **ProjectSpace**: the fully qualified namespace path of the the project. If omitted, this parameter defaults to the ProjectSpace parameter of the project configuration file. If in turn this parameter is not specified in the config file, it is constructed from the URL. For example, if the URL is "http://gitub.com/Dyalog/Dfns" the ProjectSpace will be `#.Dyalog_Dfns` for a project and `#.Dyalog_Dfns_1.2.3` for a package.   
    
    * **Alias**: The name by which the API is referenced in the parent project.  This defaults to `[name]`
 
