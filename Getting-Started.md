@@ -1,4 +1,7 @@
 AcreTools assumes some basic knowledge of Acre, and what an Acre project is. See the Acre Desktop wiki for getting started with Acre. AcreTools also assumes you are somewhat familiar with GitHub.
+
+### 1. Projects, Packages, and Dependencies.
+A project is a Git repository. A package is a specific commit of a repository, tagged with a major version number (e.g.  "2.1.3"). By definition, a package has a known, invariable state. A project, however, may be in any state at any time. It can be on any branch, have uncommitted changes, etc. A project declares its dependent packages. Often a project and one or more dependencies are developed in tandem. Thus while dependencies are specified as packages (i.e., a specific version of a project), during development (or in a test build of an application) a dependency may refer to a project (in any state) rather than a package (in a known state).    
   
 ### 1. Organization
 Projects may be placed anywhere on disk. However, if you develop multiple dependent projects at the same time, the primary project and the dependent projects must all be placed in the same folder - that is, they must be siblings. This folder is called the **local projects folder**. This folder is not specified anywhere, it is simply the folder that your project resides in.
