@@ -16,6 +16,8 @@ To update an existing installation, simply copy/paste over the existing folder.
 
 AcreTools assumes you have a GitHub account and that you have a git client installed that knows your username and password. One of the easiest ways to get  this is to install [GitHub Desktop](https://desktop.github.com/).
 
+Alternatively the minimum [Git command line tools](https://git-scm.com/downloads) may be installed.
+     
 In order to produce GitHub releases from your desktop, you will also need a GitHub **personal access token**, which you should be able to get here:
 
 > https://github.com/settings/tokens  
