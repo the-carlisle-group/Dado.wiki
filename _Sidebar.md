@@ -5,7 +5,6 @@
 * Projects, Packages, and Applications
   * [Overview](Overview)
   * [Project Configuration File](The-Project-Configuration-File)
-  * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
   * [Distribution](Distribution)
