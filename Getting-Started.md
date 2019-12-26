@@ -1,5 +1,11 @@
 AcreTools assumes some basic knowledge of Acre, and what an Acre project is. See the Acre Desktop wiki for getting started with Acre. AcreTools also assumes you are somewhat familiar with GitHub.
   
+### 1. Organization
+Projects may be placed anywhere on disk. However, if you develop multiple dependent projects at the same time, the primary project and the dependent projects must all be placed in the same folder - that is, they must be siblings. This folder is called the **local projects folder**. This folder is not specified anywhere, it is simply the folder that your project resides in.
+
+All packages are located by AcreTools in a single folder: the package cache folder, specified by the AcreTools **PackageCacheFolder** configuration parameter. When AcreTools requires a package, it first looks in the package cache folder. If not there, it looks in the local projects folder for the project and extracts the appropriate package and places it in the PackageCacheFolder. If no local project is found, AcreTools goes to the URL and downloads the package and places it in the package cache folder.      
+
+
 ### 1. Create a Project
 Create a namespace and throw in a function or two, or leave it empty), or use an existing namespace with some existing code), and create a new project by specifying a new project folder ant the namespace:  
 
