@@ -3,7 +3,7 @@
 * [Getting Started](Getting-Started)
 * [Command Reference](Command-Reference)
 * Projects, Packages, and Applications
-  * [Projects](Projects)
+  * [Overview](Overview)
   * [Project Configuration File](The-Project-Configuration-File)
   * [Packages](Packages)
   * [Applications](Applications)
