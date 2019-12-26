@@ -7,7 +7,6 @@
   * [Project Configuration File](The-Project-Configuration-File)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
-  * [Distribution](Distribution)
 * AcreFlow: A Git Workflow
   * [Introduction](AcreFlow-Introduction)
   * [Adding a Feature](AcreFlow-Adding-a-Feature)
