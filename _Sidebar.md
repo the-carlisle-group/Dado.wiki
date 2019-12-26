@@ -1,10 +1,13 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
-* [Command Reference](Command-Reference)
+* Reference
+  * [Commands](Command-Reference)
+  * [Project Configuration File Parameters](The-Project-Configuration-File)
 * Projects, Packages, and Applications
   * [Overview](Overview)
-  * [Project Configuration File](The-Project-Configuration-File)
+  * [Projects](Projects)
+  * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
 * AcreFlow: A Git Workflow
