@@ -1,16 +1,16 @@
 AcreTools supports additional parameters in the acre project configuration file:
 
-1. **Dependencies**: An array of objects, where each object contains:
+1. **Dependencies**: An array of objects defining dependent packages. URL and Version are required parameters, all others are optional:
 
    * **URL**: The URL of of the dependent project. For example: "https://github.com/the-carlisle-group/XL2APL" 
 
    * **Version**: the version of the dependent project. For example: "1.2.3"
 
-   * **ProjectSpace**: the fully qualified namespace path of the the project. If omitted, this parameter defaults to the ProjectSpace parameter of the project configuration file. If in turn this parameter is not specified in the config file, it is constructed from the URL. For example, if the URL is "http://gitub.com/Dyalog/Dfns" the ProjectSpace will be `#.Dyalog_Dfns` for a project and `#.Dyalog_Dfns_1.2.3` for a package.   
+   * **ProjectSpace**: the fully qualified namespace path to instantiate the project. If omitted, this parameter defaults to the ProjectSpace parameter of the project configuration file. If in turn this parameter is not specified in the config file, it is constructed from the URL. For example, if the URL is "http://gitub.com/Dyalog/Dfns" the ProjectSpace will be `#.Dyalog_Dfns` for a project and `#.Dyalog_Dfns_1.2.3` for a package.   
    
-   * **Alias**: The name by which the API is referenced in the parent project.  This defaults to `[name]`
+   * **Alias**: The name by which the API is referenced in the parent project. This defaults to `[name]`
 
-   * **Inject**: May be "none", "root", or "all" where _none_ indicates that no reference to the API is provided, "root" "indicates that a reference should be provided in the project root only, and "all" indicates that a reference should be provided in the root space and every subspace of the parent project.
+   * **Inject**: May be "none", "root", or "all" where _none_ indicates that no reference to the API is provided, "root" "indicates that a reference should be provided in the project root only, and "all" indicates that a reference should be provided in the root space and every subspace of the parent project. 
 
 1. **API**:  The namespace or names-space returning function that defines the project's API. It is the entry point for any parent application. If it is a namespace, then this space is the API. If it is a function name, then it must return a namespace.  If empty or undefined, then the project space is the API.  
 
