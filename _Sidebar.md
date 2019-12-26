@@ -5,7 +5,6 @@
 * Projects, Packages, and Applications
   * [Projects](Projects)
   * [Project Configuration File](The-Project-Configuration-File)
-  * [Project Libraries](Project-Libraries)
   * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
