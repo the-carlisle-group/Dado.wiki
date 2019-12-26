@@ -1,11 +1,11 @@
 ### 1. Create a Project
-Create a namespace and throw in a function or two, or leave it empty), or use an existing namespace with some existing code), and create a new project by specifying a new project folder ant the namespace:  
+Create a namespace and throw in a function or two, or leave it empty), or use an existing namespace with some existing code), and create a new project by specifying a new project folder and the namespace:  
 
 ~~~
       ]AcreTools.CreateProject c:\APLProjects\PaulMansour\MyProject  #.MyProject
 ~~~
 
-The project folder should be under a folder named for your personal or company GitHub account (`c:\APLProjects\PaulMansour\` in the above example), but don't worry about it, you can rename it later. This folder in turn should be under a library folder (e.g., `c:\APLProjects`). The CreateProject method will create as much of the path as necessary for you. Thus all of your projects will be in the same location grouped by GitHub account.  
+The CreateProject method will create as much of the path as necessary for you.
 
 > Note: You should create and you must open projects using AcreTools rather than Acre.  
 
