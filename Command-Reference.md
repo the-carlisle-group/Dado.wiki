@@ -1,10 +1,13 @@
 Most AcreTools commands operate on the **current** project. The current project is determined by the current namespace in the session when calling the command. The current namespace may be the root of the project or any subspace of the project.
 
-* [AddToGitHub](#addtogithub)
+* [AddRemote](#addremote)
+* [Build](#build)
 * [Checkout](#checkout)
 * [Commit](#commit)
+* [CreateProject](#createproject)
 * [NewFeatureBranch](#newfeaturebranch)
 * [MergeFeatureBranch](#mergefeaturebranch)
+* [OpenProject](#OpenProject)
 * [ReleaseNewVersion](#releasenewversion)
 * [RebaseFeatureBranch](#rebasefeaturebranch)
 * [RebaseContinue](#rebasecontinue)
@@ -18,11 +21,17 @@ Most AcreTools commands operate on the **current** project. The current project 
 * [SourceCode](#sourcecode)
 * [Version](#version)
 
-## AddToGitHub
+## AddRemote
 
-`]AcreTools.AddToGitHub URL`
+`]AcreTools.AddRemote URL`
 
-Enhances the current project into a Git repository and imports it into the new, empty GitHub repository at the URL. 
+Adds the bare remote repository at URL as a remote to the local project and pushes the local repository. This function also establishes the URL in the acre config file.
+
+## Build 
+
+`]AcreTools.Build version`
+
+Builds the application. The argument `version` is a string, and may be empty or may be a full version, e.g. "2.1.3", corresponding to a pre-existing  release. If version is empty, then a non-versioned application is built based on the current state of the project and any dependencies that are local.     
 
 ## Checkout
 
@@ -36,6 +45,12 @@ Checks out a branch.
 
 Commits changes on the current branch. The vast majority of the time this branch will be a feature branch, and there is no need to provide a message. All commits on a feature branch are squashed and the messages discarded when merging. If on the master branch, a message is required.
 
+## CreateProject 
+
+`]AcreTools.CreateProject Folder Space` 
+
+A cover for Acre.CreateProject. This creates the project and initializes it as a Git repository. In addition it enhances the acre config file.
+
 ## NewFeatureBranch 
 
 `]AcreTools.NewFeatureBranch name`
@@ -47,6 +62,12 @@ Create and switch to a new feature branch.
 `]AcreTools.MergeFeatureBranch message`
 
 Merges feature branch into master, and then deletes it. Choose the message carefully, as it will become a release note. You may prepend the message with a tilde (~) to omit the message from the release notes.
+
+## OpenProject
+
+`]AcreTools.OpenProject Folder`
+
+A cover for Acre.OpenProject. This opens the project and all dependent components (either projects or packages). In addition it sets up workspace references.
 
 ## ReleaseNewVersion
 
