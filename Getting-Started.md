@@ -9,8 +9,6 @@ This new project is a local Git repository. The CreateProject method will create
 
 > Note: You must create and open projects using AcreTools rather than Acre.  
 
-We must now create an empty remote repository on GitHub and push the local repository up to GitHub. 
-
 ### 2. Create a Bare (empty) Remote Repository on GitHub
 Go to GitHub and create a new repository. Use the same name for the repository as your Acre project. Decide if it should be public or private. Do NOT add a .gitIgnore file or any license files (you may add these later). There must be no commits in this repository at this stage. Note the URL of your new repository. It will look something like:
 
