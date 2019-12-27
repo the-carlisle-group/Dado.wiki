@@ -9,14 +9,14 @@ Consider the FlipDBDesktop application:
 ~~~ 
 \FlipDBDesktop
 \FlipDBDesktop\FlipDBDesktop.dws
-\FlipDBDesktop\CarlisleGroup\FlipDBDesktop
-\FlipDBDesktop\CarlisleGroup\FlipDB
-\FlipDBDesktop\CarlisleGroup\Rumba
-\FlipDBDesktop\APLTeam\MarkAPL
-\FlipDBDesktop\Dyalog\DFNS
+\FlipDBDesktop\FlipDBDesktop
+\FlipDBDesktop\FlipDB
+\FlipDBDesktop\Rumba
+\FlipDBDesktop\MarkAPL
+\FlipDBDesktop\DFNS
 ~~~
 
-The application folder is /FlipDBDesktop, which contains the workspace FlipDBDesktop.dws. This workspace contains all of the code for all of the packages. Each package is in a subfolder, by author name. When a package is included in an application, its APLSource folder is not needed or provided, as the code is already in the .dws file.
+The application folder is /FlipDBDesktop, which contains the workspace FlipDBDesktop.dws. This workspace contains all of the code for all of the packages. Each package is in a subfolder. When a package is included in an application, its APLSource folder is not needed or provided, as the code is already in the .dws file.
 
 There is nothing more to an application folder. 
 
@@ -28,11 +28,11 @@ An installed Windows application, for example, might look like this:
 
 ~~~
 c:\ProgramFiles\CarlisleGroup\FlipDB Desktop\FlipDBDesktop\FlipDBDesktop.dws
-                                            \   "         \CarlisleGroup\FlipDBDesktop
-                                            \   "         \CarlisleGroup\FlipDB
-                                            \   "         \CarlisleGroup\Rumba
-                                            \   "         \APLTeam\MarkAPL
-                                            \   "         \Dyalog\DFNS
+                                            \   "         \FlipDBDesktop
+                                            \   "         \FlipDB
+                                            \   "         \Rumba
+                                            \   "         \MarkAPL
+                                            \   "         \DFNS
                                             \System\dyalogrt.exe
                                             \System\bridge150-64_unicode.dll
 
