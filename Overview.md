@@ -1,4 +1,4 @@
-A **project** is a Git repository. A **package** is a versioned release of a project; it is a specific commit of a repository, tagged with a version number (e.g.  "2.1.3"). By definition, a package has a known, invariable state. A project, however, may be in any state at any time. It can be on any branch, have uncommitted changes, etc. A project by definition contains every package ever released. Thus if you have local copy of a repository, you have a access to every released package of that repository.
+A **project** is a Git repository. A **package** is a versioned release of a project; it is a specific commit of a repository, tagged with a version number (e.g.  "2.1.3"). By definition, a package has a known, invariable state. A project, however, may be in any state at any time. It can be on any branch, have uncommitted changes, etc. A project by definition contains every package ever released. Thus if you have a local copy of a repository, you have access to every released package of that repository.
 
 The term **component** is used to mean a *project or a package*.
 
