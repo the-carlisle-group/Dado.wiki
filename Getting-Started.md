@@ -5,22 +5,22 @@ Create a namespace and throw in a function or two, or leave it empty), or use an
       ]AcreTools.CreateProject c:\APLProjects\PaulMansour\MyProject  #.MyProject
 ~~~
 
-The CreateProject method will create as much of the path as necessary for you.
+This new project is a local Git repository. The CreateProject method will create as much of the path as necessary for you.
 
-> Note: You should create and you must open projects using AcreTools rather than Acre.  
+> Note: You must create and open projects using AcreTools rather than Acre.  
 
-A newly created Acre project knows nothing of Git or GitHub. We must now create a repository on GitHub, turn the Acre project into a Git repository, and then push the local repository up to GitHub. 
+We must now create an empty remote repository on GitHub and push the local repository up to GitHub. 
 
-### 2. Create a Repository on GitHub
-Go to GitHub and create a new repository. Use the same name for the repository as your Acre project. Decide if it should be public or private. Feel free to add a ReadMe and/or a Licence file (don't worry, you can add them later too), but DO NOT add a .gitIgnore file. AcreTools will handle the .gitignore file for you.  Note the URL of your new repository. It will look something like:
+### 2. Create a Bare (empty) Remote Repository on GitHub
+Go to GitHub and create a new repository. Use the same name for the repository as your Acre project. Decide if it should be public or private. Do NOT add a .gitIgnore file or any license files (you may add these later). There must be no commits in this repository at this stage. Note the URL of your new repository. It will look something like:
 
 ~~~
 https://github.com/PaulMansour/MyProject.git
 ~~~
 
-### 3. Push the Project to GitHub
+### 3. Tell the Local Repository about the Remote Repository
 
-Once we have a GitHub repository, we must turn the Acre project into a local repository and push it up to GitHub using the `AddRemote` command which takes the URL noted above as an argument:
+Use the `AddRemote` command to let the local repository know about the remote repository. This command takes the URL noted above as an argument:
 
 >  Make sure you are in the project namespace or any subspace of the project before running the command. All AcreTools commands that are project specific take the current namespace as an implicit input. The current namespace implies the project. 
 
