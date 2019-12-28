@@ -31,7 +31,7 @@ Adds the bare remote repository at URL as a remote to the local project and push
 
 `]AcreTools.Build version`
 
-Builds the application. The argument `version` is a string, and may be empty or may be a full version, e.g. "2.1.3", corresponding to a pre-existing  release. If version is empty, then a non-versioned application is built based on the current state of the project and any dependencies that are local.     
+Builds the application. The argument `version` is a string, and may be empty or may be a full version, e.g. "2.1.3", corresponding to a pre-existing  release. If version is empty, then a non-versioned application is built based on the current state of the project and any dependencies that are local. If a version is specified, then a versioned application is built from the primary package and all dependent packages. In either case, any required packages are generated from local projects or downloaded as necessary and placed in the package cache folder.    
 
 ## Checkout
 
