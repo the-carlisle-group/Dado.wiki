@@ -16,7 +16,7 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **DevelopementSpaces** A list of top level namespaces that are not needed for packages.
 
-1. **DevelopementFolder** A list of folders that are not needed for packages.
+1. **DevelopementFolders** A list of folders that are not needed for packages.
 
 1. **OnBuild**: A callback function that is executed by the Build function, and thus the ReleaseNewVersion function which executes Build. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts
 
