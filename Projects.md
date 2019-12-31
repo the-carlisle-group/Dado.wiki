@@ -6,7 +6,9 @@ The last two segments of the URL implicitly define a project **group** and proje
 ### Project Namespace
 In general, a project should be portable. That is, it should not matter where it is instantiated in the namespace tree, or even what the name of the namespace is, or indeed if it is in a named-namespace as opposed to an anonymous space. New projects should always strive for portability.  A project must be portable in order to allow multiple versions of the same project to operate in the same workspace. However, legacy applications are often not portable, and it is often not worth the effort to change them. AcreTools makes it easy to work with portable and non-portable projects.
 
-The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. If the ProjectSpace parameter is left blank or undefined, then in development mode the project will be loaded into #.[ProjectName], otherwise it is loaded into the space specified by the parameter. When a dependency is loaded, it is loaded into the space explicitly specified in the dependency. If this is blank or undefined, it is loaded into the space 
+The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. It defaults to #.[ProjectName]. A dependency specification may have its own ProjectSpace parameter. It defaults to the ProjectSpace parameter in the target project configuration file (which in turn defaults to #.[ProjectName]. In either case, the ProjectSpace parameter may be set to the special value '*', which is interpreted as #.[Group]_[Name]_[Version]. This guarantees a unique project space name, and allows multiple versions of the same project to operate in the same workspace.
+
+Thus the consumer of a package, when specifying the dependency, has total control over where the package is instantiated. 
 
 ### Project API and Aliases   
 
