@@ -6,15 +6,13 @@ The last two segments of the URL implicitly define a project **group** and proje
 ### Project Namespace
 In general, a project should be portable. That is, it should not matter where it is instantiated in the namespace tree, or even what the name of the namespace is, or indeed if it is in a named-namespace as opposed to an anonymous space. New projects should always strive for portability.  A project must be portable in order to allow multiple versions of the same project to operate in the same workspace. However, legacy applications are often not portable, and it is often not worth the effort to change them. AcreTools makes it easy to work with portable and non-portable projects.
 
-The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. It defaults to #.[ProjectName]. A dependency specification may have its own ProjectSpace parameter. It defaults to the ProjectSpace parameter in the target project configuration file (which in turn defaults to #.[ProjectName]. In either case, the ProjectSpace parameter may be set to the special value '*', which is interpreted as #.[Group]_[Name]_[Version]. This guarantees a unique project space name, and allows multiple versions of the same project to operate in the same workspace.
+The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. It defaults to #.[ProjectName]. A dependency specification may have its own ProjectSpace parameter. It defaults to the ProjectSpace parameter in the target project configuration file (which in turn defaults to #.[ProjectName]. In either case, the ProjectSpace parameter may be set to the special value '*', which is interpreted as #.[Group] _ [Name] _ [Version]. This guarantees a unique project space name, and allows multiple versions of the same project to operate in the same workspace.
 
 Thus the consumer of a package, when specifying the dependency, has total control over where the package is instantiated. 
 
 ### Project API and Aliases   
-
-
+The API configuration parameter specifies the access point for the project, relative to the project space. It defaults to the project space itself. It may be specified as a namespace or any function that returns a namespace. Thus the project author determines the API and the consumer cannot change this. However, the consumer can specify an Alias when specifying a dependency. The alias is instantiated as a reference to the API of the dependency. The alias defaults to the project name. The alias is instantiated in the project root or in all sub-spaces, as determined by the Inject parameter of the dependency. 
   
-
 ### Project Namespace Structure
 
 The Acre project namespace may be structured anyway you like. However, following certain conventions allows AcreTools to do a lot for you. Generally, at a minimum, you should create at least one level of namespaces if just to separate tests from main code. Thus even the simplest utility project would have something like `Main` and `Tests` in the project root. 
