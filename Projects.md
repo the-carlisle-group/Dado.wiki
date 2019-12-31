@@ -1,15 +1,14 @@
 ### Identifying Projects
 AcreTools enhances the concept of project defined by Acre. Most importantly, AcreTools adds a URL parameter to the Acre configuration file. This project URL will generally be a GitHub URL (or any similar service). It uniquely identifies the project, and of course locates it on the internet. From the point of view of dependency management, the name and path of the project folder is irrelevant to identifying the project, (Though obviously the project folder should be somewhat eponymously named.) The URL is added to the Acre config file by the `]AcreTools.AddRemote`command, which associates a local project with an new, bare repository. 
 
-The last two segments of the URL implicitly define a project **group** and project **name**. For example, if the project URL is "https://github.com/Dyalog/Dfns", then the project name is Dfns and the project group is Dyalog. ProjectName and ProjectGroup parameters may be used to explicitly override these values (which should only be done if there is good reason). 
-
+The last two segments of the URL implicitly define a project **group** and project **name**. For example, if the project URL is "https://github.com/Dyalog/Dfns", then the project name is Dfns and the project group is Dyalog. The configuration parameters **ProjectName** and **ProjectGroup** may be used to explicitly override these values (which should only be done if there is good reason). 
 
 ### Project Namespace
 In general, a project should be portable. That is, it should not matter where it is instantiated in the namespace tree, or even what the name of the namespace is, or indeed if it is in a named-namespace as opposed to an anonymous space. New projects should always strive for portability.  A project must be portable in order to allow multiple versions of the same project to operate in the same workspace. However, legacy applications are often not portable, and it is often not worth the effort to change them. AcreTools makes it easy to work with portable and non-portable projects.
 
-The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. If the ProjectSpace parameter is left blank or undefined, then in development mode the project will be loaded into #.[ProjectName], otherwise it is loaded into the space specified by the parameter. When a dependency is loaded, it is loaded into the space explicilty specified in the dependecny. If this is blank or undefined, it is loaded into the space 
+The ProjectSpace parameter of the AcreConfig file determines where a project is instantiated. If the ProjectSpace parameter is left blank or undefined, then in development mode the project will be loaded into #.[ProjectName], otherwise it is loaded into the space specified by the parameter. When a dependency is loaded, it is loaded into the space explicitly specified in the dependency. If this is blank or undefined, it is loaded into the space 
 
-   
+### Project API and Aliases   
 
 
   
