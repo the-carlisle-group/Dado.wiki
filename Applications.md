@@ -1,4 +1,8 @@
-An application is a collection of one or more packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files.
+An application is a collection of one or more packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files. All API referenes  An application maybe thought of as a "compiled project". An project is compiled using the ]AcreTools.Build command.
+
+We may build a **versioned** or **non-versioned** instance of the application. The argument to the build command is a version 
+
+All API references are set in the workspace.
 
 One of the packages in the collection is considered the primary package, and the rest are dependent packages. There may be zero dependent packages. 
 
