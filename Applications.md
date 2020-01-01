@@ -1,12 +1,10 @@
-An application is a collection of one or more packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files. All API referenes  An application maybe thought of as a "compiled project". An project is compiled using the ]AcreTools.Build command.
+An application is a collection of one or more packages, delivered in a folder (the **application folder**), with each package's code pre-fixed in a common workspace (the **application workspace**) rather than text files. All API references are instantiated in the workspace.  An application maybe thought of as a **compiled project**. An application is built (or compiled) with the **]AcreTools.Build** command.
 
-We may build a **versioned** or **non-versioned** instance of the application. The argument to the build command is a version 
+We may build a **versioned** or **non-versioned** instance of the application. If the argument to Build is a version number, the application is versioned. All of the components of the application are packages, that is, specific versions of projects. If the argument to build is empty, then resulting application is non-versioned. The primary component will be a project in a potentially unknown state. Any dependent projects that are developed in tandem will also be included in the application as projects in potentially unknown states.   
 
-All API references are set in the workspace.
+An application includes a **manifest file** (manifest.txt) that list all of the components and their versions or states. For component packages, the version is provided. For component projects, the commit hash and the current branch name are provided. In addition, an indication of state of the branch (dirty or clean) is provided. 
 
-One of the packages in the collection is considered the primary package, and the rest are dependent packages. There may be zero dependent packages. 
-
-Normally the name of the application is the same as the name of the primary package. 
+One of the packages in the collection is considered the primary package, and the rest are dependent packages. There may be zero dependent packages. Normally the name of the application is the same as the name of the primary package. 
 
 Consider the FlipDBDesktop application:
 
