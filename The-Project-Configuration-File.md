@@ -2,9 +2,9 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **URL**: The URL of the project. For example "https://github.com/the-carlisle-group/AcreTools" 
 
-1. **ProjectGroup**: This defaults to the penultimate segment of the URL. 
+1. **Group**: This defaults to the penultimate segment of the URL. 
 
-1. **ProjectName**: This defaults to the last segment of the URL.
+1. **Name**: This defaults to the last segment of the URL.
 
 1. **Dependencies**: An array of objects defining dependent packages. URL and Version are required parameters, all others are optional:
 
