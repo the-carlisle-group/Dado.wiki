@@ -10,6 +10,7 @@
   * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
+  * [On the Use of Packages](On-the-Use-of-Packages)
 * AcreFlow: A Git Workflow
   * [Introduction](AcreFlow-Introduction)
   * [Adding a Feature](AcreFlow-Adding-a-Feature)
