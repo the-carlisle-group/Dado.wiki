@@ -30,7 +30,11 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
 
-1. **DyalogVersion**:  The minimum Dyalog version required for the Project.  
+1. **DyalogVersion**:  The minimum Dyalog version required for the Project.
+
+1. **Public**: numeric 1 or 0. The default is 0. This should be set to 1 if the project is a public project.
+This flag is used to track and increment build ids. Public projects look for sibling repository named **PublicBuildIDs**,
+while private repositories look for **PrivateBuildIDs'.    
 
 
 
