@@ -1,3 +1,5 @@
+* [Don't trap 0](#don'ttrap0)
+* [Don't use `⍬` as a place holder for a namespace or class](#Don'tuse`⍬`asaplaceholderforanamespaceorclass)
 
 ## Don't trap 0
 If you trap 0 around anything more than trivial code, you have no idea if your code works the way you think it works, and it probably does not. Minimize the amount of code wrapped in a trap. Use a specific error number (like 6 for VALUE ERROR) if you can. Use a dfn with an error guard to trap trivial code. 
