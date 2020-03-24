@@ -21,9 +21,9 @@ If you trap 0 around anything more than trivial code, you have no idea if your c
 ~~~
 
 ## Don't use `⍬` as a place holder for a namespace or class 
-Use 0 instead. Namespaces and classes are scalar items and may be compared with each other or any scaler with `=` rather than `≡`.  Thus a zero is a perfect value to use for missing or unknown instance of class or namespace. 
+Use 0 instead. Namespaces and classes are scalar items and may be compared with each other or any scaler with `=` rather than `≡`.  Inserting a `⍬` into an array of namespaces increases the depth, and makes many operations more complex. A zero keeps the depth at 1. Thus a zero is a perfect value to use for a missing or unknown instance of a class or namespace. 
 
-### Compare and Contrast
+### Compare
 ~~~
      0=(⎕NS '') 0 (⎕NS '') 
 0 1 0
