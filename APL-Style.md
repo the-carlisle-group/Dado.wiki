@@ -1,5 +1,5 @@
 
-## Don't Trap 0
+## Don't trap 0
 If you trap 0 around anything more than trivial code, you have no idea if your code works the way you think it works, and it probably does not. Minimize the amount of code wrapped in a trap. Use a specific error number (like 6 for VALUE ERROR) if you can. Use a dfn with an error guard to trap trivial code. 
 
 ### Bad
@@ -19,3 +19,16 @@ If you trap 0 around anything more than trivial code, you have no idea if your c
 ~~~
 {6::'' ⋄ ⍵.Name}
 ~~~
+
+## Don't use `⍬` as a place holder for a namespace or class 
+Use 0 instead. Namespaces and classes are scalar items and may be compared with each other or any scaler with `=` rather than `≡`.  Thus a zero is a perfect value to use for missing or unknown instance of class or namespace. 
+
+### Compare and Contrast
+~~~
+     0=(⎕NS '') 0 (⎕NS '') 
+0 1 0
+     (⊂⍬)≡¨(⎕NS'') ⍬ (⎕NS'')
+0 1 0
+~~~
+
+   
