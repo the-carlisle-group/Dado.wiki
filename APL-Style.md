@@ -11,6 +11,12 @@
 * [Don't abbreviate names](#don'tabbreviatenames)
 * [Don't use long names for short-lived variables](#don'tuselongnamesforshort-livedvariables)
 * [Don't use short names for long-lived variables](#don'tuseshortnamesforlong-livedvariables)
+* [Don't write long function headers](#don'twritelongfunctionheaders)
+* [Don't write long lines of code](#don'twritelonglinesofcode)
+* [Don't write long functions](#don'twritelongfunctions)
+* [Don't require multiple, ordered arguments](#don'trequiremultiple,orderedarguments)
+* [Don't trap errors in utility or low-level functions](#don'ttraperrorsinutilityorlow-levelfunctions)
+* [Don't comment lines of code](#don'tcommentlinesofcode)
 
 ## Don't use trad functions and control structures
 There is almost never a reason to use a trad function. 
@@ -102,14 +108,14 @@ Keep your functions thin. If you need to scroll to the right, your lines of code
 ## Don't write long functions
 Keep your functions short. If you need to scroll down, or use collapsing tree views, or control structures to divide it into sections, or an Uber car to get from one end to the other, your function is too damn long! 
 
-## Don't pack more than two or three items into `⍵`
+## Don't require multiple, ordered arguments 
 Use a namespace to pass multiple named arguments to a function.  Order is then unimportant, and it is easier to default specific items. 
  
 ## Don't trap errors in utility or low-level functions 
 Expect the arguments to be valid. Trap as high up the stack as possible.
 
 ## Don't comment lines of code
-Carefully choose the name of your function, its arguments, and its result.  Provide a comment line or two or three at the top of the function describing the arguments and the result.  
+You read that correctly. Carefully choose the name of your function, its arguments, and its result. Provide a comment line or two or three at the top of the function describing the arguments and the result.  
 
    
 
