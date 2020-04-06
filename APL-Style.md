@@ -1,5 +1,23 @@
+* [Don't use classes](#don'tuseclasses)
 * [Don't trap 0](#don'ttrap0)
 * [Don't use `⍬` as a place holder for a namespace or class](#Don'tuse`⍬`asaplaceholderforanamespaceorclass)
+
+## Don't use classes
+Don't use classes unless you intend to properly encapsulate. That is, if your class definition begins with 50 public fields, and you can't be bothered to write the getters and setters to that would make them properties, what's the point? This would eliminate 99.9 percent of all classes ever written in Dyalog APL. Use regular functions in a (named) namespace to act as methods of a class. Use unnamed namespaces for instances. Pass the the instance to the method as the left argument. Thus, instead of writing;
+
+~~~
+  i.MethodName x
+~~~
+
+we would write:
+
+~~~
+  i MethodName x
+~~~
+
+
+
+
 
 ## Don't trap 0
 If you trap 0 around anything more than trivial code, you have no idea if your code works the way you think it works, and it probably does not. Minimize the amount of code wrapped in a trap. Use a specific error number (like 6 for VALUE ERROR) if you can. If you must trap, use a dfn with a specific error guard to trap trivial code. 
