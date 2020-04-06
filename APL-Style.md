@@ -8,6 +8,7 @@
 * [Don't use classes](#don'tuseclasses)
 * [Don't trap 0](#don'ttrap0)
 * [Don't use `⍬` as a place holder for a namespace or class](#Don'tuse`⍬`asaplaceholderforanamespaceorclass)
+* [Don't abbreviate names](#don'tabbreviatenames)
 
 
 ## Don't use trad functions and control structures
@@ -82,4 +83,20 @@ Use 0 instead. Namespaces and classes are scalar items and may be compared with 
 0 1 0
 ~~~
 
-   
+## Don't abbreviate names
+In the proper circumstances, the letter `d` is an excellent name. Again, in the proper circumstances, the string `NextRateAdjustmentDate` may be an excellent name, as is the string `NRADate`. These names have in common the following property: they may be spoken over the phone, and the hearer has a reasonable chance of understanding what is being communicated. The string `NxtRtAdjDt` is _never_ a good name. It sows confusion. It is the Voldemort of names by force: it must not be spoken because it cannot be spoken. 
+
+## Don't use long names for short-lived variables
+In dfns, the left argument is `⍺`, and the right argument is `⍵`. Not `alpha` and `omega`, but `⍺` and `⍵`. The 26 individual letters of the alphabet provide the next best 26 choices for local variable names. If you need more, your function is probably trying to do too much.  Long names obscure the relationship between primitive functions, and make anything more than a trivial expressions hard to read. 
+
+## Don't use short names for long-lived variables
+Use long, descriptive names for long-lived variables. A long-lived variable is is either a global or semi-global (both of which should generally be avoided), or a property or field in class, or a variable in an unnamed namespace.  Marshal long variables names into short names by assignment when you don't want long names for short-lived variables.  
+
+
+ 
+
+
+
+## Naming
+Most names are too long 
+The length of a name should be inversely proportional to the life of its associated item.       
