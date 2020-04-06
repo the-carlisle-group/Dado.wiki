@@ -9,7 +9,8 @@
 * [Don't trap 0](#don'ttrap0)
 * [Don't use `⍬` as a place holder for a namespace or class](#Don'tuse`⍬`asaplaceholderforanamespaceorclass)
 * [Don't abbreviate names](#don'tabbreviatenames)
-
+* [Don't use long names for short-lived variables](#don'tuselongnamesforshort-livedvariables)
+* [Don't use short names for long-lived variables](#don'tuseshortnamesforlong-livedvariables)
 
 ## Don't use trad functions and control structures
 There is almost never a reason to use a trad function. 
@@ -95,8 +96,3 @@ Use long, descriptive names for long-lived variables. A long-lived variable is i
 
  
 
-
-
-## Naming
-Most names are too long 
-The length of a name should be inversely proportional to the life of its associated item.       
