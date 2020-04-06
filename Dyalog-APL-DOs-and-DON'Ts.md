@@ -1,6 +1,6 @@
 OK, well just DON'Ts, but many if not most are thinly disguised DOs. 
 
-* [Don't use trad functions and control structures](#don'tusetradfunctionsandcontrolstructures)
+* [Don't use trad functions and control structures](#dontusetradfunctionsandcontrolstructures)
 * [Don't nest control structures](#don'tnestcontrolstructures)
 * [Don't nest parentheses](#don'tnestparentheses)
 * [Don't use namespace scripts](#Don'tusenamespacescripts)
