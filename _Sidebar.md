@@ -18,3 +18,4 @@
   * [Handling Merge Conflicts](AcreFlow-Handling-Merge-Conflicts)
   * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
   * [Best Practices](AcreFlow-Best-Practices)
+* [Dyalog APL DOs and DON'Ts](Dyalog-APL-DOs-and-DON'Ts)
