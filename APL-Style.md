@@ -1,3 +1,5 @@
+* [Don't use trad functions and control structures](#don'tusetradfunctionsandcontrolstructures)
+* [Don't nest control structures](#don'tnestcontrolstructures)
 * [Don't nest parentheses](#don'tnestparentheses)
 * [Don't use namespace scripts](#Don'tusenamespacescripts)
 * [Don't use `⎕CS`](#Don'tuse`⎕CS`)
@@ -7,6 +9,16 @@
 * [Don't trap 0](#don'ttrap0)
 * [Don't use `⍬` as a place holder for a namespace or class](#Don'tuse`⍬`asaplaceholderforanamespaceorclass)
 
+
+## Don't use trad functions and control structures
+There is almost never a reason to use a trad function. 
+First, naming things is difficult (one of the hardest tasks in programming someone famous once said). Dfns name your arguments for you, and do not require you to name your result. That is three difficult decisions that are made for you by the wisdom of our ancestors. 
+
+More importantly, the biggest problem with traditional functions are control structures. Control structures make it much too easy to accumulate technical dept, and much too easy to write really long, meandering functions. When a bug or design issue is encountered it is tempting to just `:If :Then :Else` around it, or worse yet, `:Trap 0` around it, when re-thinking and refactoring should be done. But the heart of the problem is that control structures let us avoid naming a new function. As noted, naming is hard, and programmers are lazy. Wherever a control structure is used to avoid naming a new function, we see an ill-defined comment that attempts to accomplish the task. Let your functions do the talking!
+Use dfns, and let you functions themselves be the control structures. If your functions are well-named, there is almost no need to comment the code.     
+
+## Don't nest control structures
+First, don't use control structures. But if you must, don't nest them.
 
 ## Don't nest parentheses
 One level is fine. Even multiple non-nested pairs on a line is OK. There is nothing wrong with using parenthesis to change the order of execution (that's what they are for):
