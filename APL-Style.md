@@ -20,13 +20,13 @@ More importantly, the biggest problem with traditional functions are control str
 Use dfns, and let you functions themselves be the control structures. If your functions are well-named, there is almost no need to comment the code.     
 
 ## Don't nest control structures
-First, don't use control structures. But if you must, don't nest them.
+[Don't use control structures](#don'tusetradfunctionsandcontrolstructures). But if you must, don't nest them.
 
 ## Don't nest parentheses
 One level is fine. Even multiple non-nested pairs on a line is OK. There is nothing wrong with using parenthesis to change the order of execution (that's what they are for):
 
 ~~~
-(+⌿v)÷≢v
+(+/⍵)÷⍴⍵
 ~~~
 
 
