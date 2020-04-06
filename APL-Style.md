@@ -93,6 +93,25 @@ In dfns, the left argument is `⍺`, and the right argument is `⍵`. Not `alpha
 ## Don't use short names for long-lived variables
 Use long, descriptive names for long-lived variables. A long-lived variable is is either a global or semi-global (both of which should generally be avoided), or a property or field in class, or a variable in an unnamed namespace.  Marshal long variables names into short names by assignment when you don't want long names for short-lived variables.  
 
+## Don't write long function headers
+[Don't use trad functions](#don'tusetradfunctionsandcontrolstructures) But if you do, don't have your header so long that you have to scroll. And don't put the header on multiple lines! Use a namespace to encapsulate local variables if you really need a lot.  
 
+## Don't write long lines of code
+Keep your functions thin. If you need to scroll to the right, your lines of code are too damn long! 
+
+## Don't write long functions
+Keep your functions short. If you need to scroll down, or use collapsing tree views, or control structures to divide it into sections, or an Uber car to get from one end to the other, your function is too damn long! 
+
+## Don't pack more than two or three items into `⍵`
+Use a namespace to pass multiple named arguments to a function.  Order is then unimportant, and it is easier to default specific items. 
  
+## Don't trap errors in utility or low-level functions 
+Expect the arguments to be valid. Trap as high up the stack as possible.
+
+## Don't comment lines of code
+Carefully choose the name of your function, its arguments, and its result.  Provide a comment line or two or three at the top of the function describing the arguments and the result.  
+
+   
+
+
 
