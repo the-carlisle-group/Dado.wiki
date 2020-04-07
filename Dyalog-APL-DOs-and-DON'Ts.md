@@ -2,6 +2,7 @@ OK, well just DON'Ts, but many if not most are thinly disguised DOs.
 
 * [Don't use trad functions and control structures](#dontusetradfunctionsandcontrolstructures)
 * [Don't nest control structures](#don'tnestcontrolstructures)
+* [Don't mix code golf with control structures](#don'tmixcodegolfwithcontrolstructures)
 * [Don't nest parentheses](#don'tnestparentheses)
 * [Don't use namespace scripts](#Don'tusenamespacescripts)
 * [Don't use `⎕CS`](#Don'tuse`⎕CS`)
@@ -20,6 +21,7 @@ OK, well just DON'Ts, but many if not most are thinly disguised DOs.
 * [Don't trap errors in utility or low-level functions](#don'ttraperrorsinutilityorlow-levelfunctions)
 * [Don't comment lines of code](#don'tcommentlinesofcode)
 
+
 ## Don't use trad functions and control structures
 There is almost never a reason to use a trad function. 
 First, naming things is difficult (one of the hardest tasks in programming someone famous once said). Dfns name your arguments for you, and do not require you to name your result. That is three difficult decisions that are made for you, every time you write a function, by the wisdom of our ancestors. 
@@ -29,6 +31,9 @@ Use dfns, and let you functions themselves be the control structures. If your fu
 
 ## Don't nest control structures
 [Don't use control structures](#don'tusetradfunctionsandcontrolstructures). But if you must, don't nest them.
+
+## Don't mix code golf with control structures
+[Don't use control structures](#don'tusetradfunctionsandcontrolstructures), But if you do,  don't write a long string of jots and tacks, with a tilda diaresis thrown in for good measure, all dangling off the end of an :If statement in the middle of a 100 line function full of loops and case statements. Write functions at the same level of abstraction. Functions should be mostly primitives, or mostly calls to other functions. Functions should be mostly readable in English, or in APL.
 
 ## Don't nest parentheses
 One level is fine. Even multiple non-nested pairs on a line is OK. There is nothing wrong with using parenthesis to change the order of execution (that's what they are for):
