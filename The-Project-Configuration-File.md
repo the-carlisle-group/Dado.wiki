@@ -34,7 +34,7 @@ AcreTools supports additional parameters in the acre project configuration file:
 
 1. **Public**: numeric 1 or 0. The default is 0. This should be set to 1 if the project is a public project.
 This flag is used to track and increment build ids. Public projects look for sibling repository named **PublicBuildIDs**,
-while private repositories look for **PrivateBuildIDs'.    
+while private repositories look for **PrivateBuildIDs**.    
 
 
 
