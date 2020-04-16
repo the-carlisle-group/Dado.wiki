@@ -20,6 +20,7 @@ OK, well just DON'Ts, but many if not most are thinly disguised DOs.
 * [Don't require multiple, ordered arguments](#don'trequiremultiple,orderedarguments)
 * [Don't trap errors in utility or low-level functions](#don'ttraperrorsinutilityorlow-levelfunctions)
 * [Don't comment lines of code](#don'tcommentlinesofcode)
+* [Don't use the result of ⎕DQ](#don'tusetheresultof⎕DQ)
 
 
 ## Don't use trad functions and control structures
@@ -105,6 +106,9 @@ Expect the arguments to be valid. Trap as high up the stack as possible.
 
 ## Don't comment lines of code
 You read that correctly. Carefully choose the name of your function, its arguments, and its result. Provide a comment line or two or three at the top of the function describing the arguments and the result.  
+
+## Don't use the result of `⎕DQ`
+Or of the `Wait` method. Use callbacks on your GUI objects. Do not exit `⎕DQ` and inspect the result and take action based it. If you do this, you will be unable to write automated GUI tests. If you need to run `⎕DQ` to make a form modal, it must be on the last line of the function, and the result thrown away. There should be a guard or a no-op in cover function that bypasses the `Wait` when running tests.  
 
    
 
