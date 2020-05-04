@@ -1,3 +1,5 @@
+# THIS IS A DRAFT
+
 
 _DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT_
 
@@ -9,11 +11,13 @@ By definition, for the primary project, the tests are run on a feature branch th
 
  If, on the other hand, there are dependencies developed in tandem, then it is very likely that the   
 
-When developing multiple dependent projects simultaneously poses challenges. Typically a new feature is desired in the primary project  **A** which in turn requires an enhancement to the dependent project **B**.  While developing, both projects  Project B is.
+Developing multiple dependent projects simultaneously poses challenges. Typically a new feature is desired in the primary project  **A** which in turn requires an enhancement to the dependent project **B**.  The dependent project B must be enhanced first, and new version released. The primary project must then be updated to the specified version of B. However in practice, we have both of these projects 
 
-If two projects can be combined into one, it . However there are many reasons to have separate repositories. 
 
-Many small and dependent projects. In fact, companies like Goolge and Facebook use massive monorepos that      
+
+If two projects can be combined into one, it. However there are many reasons to have separate repositories. 
+
+Many small and dependent projects. In fact, companies like Google and Facebook use massive monorepos that while making some things easier, make many other things more difficult.       
 
 Before running tests, the primary project should be opened with -f parameter to force dependent packages (in a known state) rather than dependent projects (in an unknown state) to be loaded.   
 
