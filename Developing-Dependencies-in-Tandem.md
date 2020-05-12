@@ -22,23 +22,52 @@ Many small and dependent projects. In fact, companies like Google and Facebook u
 
 Before running tests, the primary project should be opened with -f parameter to force dependent packages (in a known state) rather than dependent projects (in an unknown state) to be loaded.   
 
-The **DependencyReport** command shows the dependencies, the current specified version, a newer version if available, and if there are any unreleased commits: 
+The **DependencyReport** command displays the versioned state of the dependencies (the states used in a versioned build) and the current state of the dependencies (the states used in a non-versioned build) in the workspace. In this example, the parent project FlipDBDesktop has been opened without the -f parameter, which loads sibling cloned dependencies as projects, not packages:
 
 ~~~
       ]AcreTools.DependencyReport
-┌─────────────────────────────────────────────────────┐
-│ FlipDBDesktop Dependency Report                     │
-├─────────────────────────────────────────────────────┤
-│               Specified  New           Unreleased   │
-│   Dependency  Version    Version       Commits      │
-│  -------------------------------------------------  │
-│   *FlipDB     2.0.21     Yes (2.0.22)  Yes (1)      │
-│   *Rumba      0.1.6                                 │
-│    XL2APL     0.0.13                   ?            │
-│   *CashFlow   2.0.5                                 │
-├─────────────────────────────────────────────────────┤
-│ * Local project (vs remote package)                 │
-└─────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────┐
+│ FlipDBDesktop Dependency Report                                            │
+├────────────────────────────────────────────────────────────────────────────┤
+│               Specified  Loaded   Current       New           Unreleased   │
+│   Dependency  Version    Version  Branch        Version       Commits      │
+│  ------------------------------------------------------------------------  │
+│   *FlipDB     2.0.21     2.0.22   !feature/WIP  Yes (2.0.22)  Yes (3)      │
+│   *Rumba      0.1.6      ←         master                                  │
+│    XL2APL     0.0.13     ←         n/a                        ?            │
+│   *CashFlow   2.0.5      ←         master                                  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ * Locally cloned project (vs package)                                      │
+│ ! Uncommitted changes                                                      │
+│   Current workspace state is **NOT** safe for testing for release.         │
+└────────────────────────────────────────────────────────────────────────────┘    
+~~~
+For each dependency, the dependency report displays:
+
+* **Dependency:** The name of the dependency, preceded by an asterisk if the dependency is loaded from a local clone of the project rather than a package.
+* **Specified Version:** The version that will be used when doing a versioned build of the parent project or releasing a new version of the parent project.
+* **Loaded Version:** The version that is currently loaded in the workspace. For a package, this is, by definition, the same as the specified version. For a project, it may be a higher version.
+* **Current Branch:** The current branch of the project. For a package it is non-applicable (it is by definition the master). 
+* **New Version:** The latest version available, if it differs from the specified version. 
+* **Unreleased Commits:** The number of released commits for projects. For packages, this is unknown and not applicable.  
+
+Re-opening the parent project with the -f parameter to force dependencies to be loaded as packages rather than projects yields:
+
+~~~
+      ]AcreTools.DependencyReport
+┌───────────────────────────────────────────────────────────────────────┐
+│ FlipDBDesktop Dependency Report                                       │
+├───────────────────────────────────────────────────────────────────────┤
+│               Specified  Loaded   Current  New           Unreleased   │
+│   Dependency  Version    Version  Branch   Version       Commits      │
+│  -------------------------------------------------------------------  │
+│    FlipDB     2.0.21     ←         n/a     Yes (2.0.22)  ?            │
+│    Rumba      0.1.6      ←         n/a                   ?            │
+│    XL2APL     0.0.13     ←         n/a                   ?            │
+│    CashFlow   2.0.5      ←         n/a                   ?            │
+├───────────────────────────────────────────────────────────────────────┤
+│   Current workspace state is safe for testing for release.            │
+└───────────────────────────────────────────────────────────────────────┘
 ~~~
 
-For dependend 
+
