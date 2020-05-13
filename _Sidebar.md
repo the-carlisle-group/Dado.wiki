@@ -17,5 +17,6 @@
   * [Releasing a New Version](AcreFlow-Releasing-a-New-Version)
   * [Handling Merge Conflicts](AcreFlow-Handling-Merge-Conflicts)
   * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
+  * [Developing Multiple Dependent Projects](Developing-Multiple-Dependent-Projects)
   * [Best Practices](AcreFlow-Best-Practices)
 * [Dyalog APL DOs and DON'Ts](Dyalog-APL-DOs-and-DON'Ts)
