@@ -1,3 +1,6 @@
+***
+# DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT 
+***
 Before merging a feature branch back into the master branch, all tests should be executed and pass. If any test breaks or fails, the code should be fixed, and the tests re-executed. This should be repeated as necessary until all tests pass. It is possible that other feature branches have been merged into the master in the meantime, and that the merge may fail and the feature branch must be rebased to the master. If this is the case, after rebasing, the tests should be run again. If there is a high probability that rebasing will necessary, the rebase should be done first to avoid running and potentially fixing the tests twice.
 
 By definition, for the primary project, the tests are run on a feature branch that will be fast-forward merged to the master. If there are no dependencies, or if all the dependencies are loaded as packages, then the workspace is in the proper state for running tests before merging to the master. 
