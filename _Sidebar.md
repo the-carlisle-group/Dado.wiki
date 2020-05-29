@@ -11,14 +11,14 @@
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
   
-* AcreFlow: A Git Workflow
-  * [Introduction](AcreFlow-Introduction)
-  * [Adding a Feature](AcreFlow-Adding-a-Feature)
-  * [Releasing a New Version](AcreFlow-Releasing-a-New-Version)
-  * [Handling Merge Conflicts](AcreFlow-Handling-Merge-Conflicts)
-  * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
+* DadoFlow: A Git Workflow
+  * [Introduction](DadoFlow-Introduction)
+  * [Adding a Feature](DadoFlow-Adding-a-Feature)
+  * [Releasing a New Version](DadoFlow-Releasing-a-New-Version)
+  * [Handling Merge Conflicts](DadoFlow-Handling-Merge-Conflicts)
+  * [Patching an Old Version](DadoFlow-Patching-an-Old-Version)
   * [Developing Multiple Dependent Projects](Developing-Multiple-Dependent-Projects)
-  * [Best Practices](AcreFlow-Best-Practices)
+  * [Best Practices](DadoFlow-Best-Practices)
 * Philosophy and Other Nonsense
   * [On the Use of Packages](On-the-Use-of-Packages)
   * [On How Not to Code in Dyalog APL](How-Not-To-Code-In-Dyalog-APL)
