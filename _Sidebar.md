@@ -10,7 +10,7 @@
   * [Packages](Packages)
   * [Applications](Applications)
   * [User Command Apps](User-Command-Apps)
-  * [On the Use of Packages](On-the-Use-of-Packages)
+  
 * AcreFlow: A Git Workflow
   * [Introduction](AcreFlow-Introduction)
   * [Adding a Feature](AcreFlow-Adding-a-Feature)
@@ -19,4 +19,6 @@
   * [Patching an Old Version](AcreFlow-Patching-an-Old-Version)
   * [Developing Multiple Dependent Projects](Developing-Multiple-Dependent-Projects)
   * [Best Practices](AcreFlow-Best-Practices)
-* [Dyalog APL DOs and DON'Ts](Dyalog-APL-DOs-and-DON'Ts)
+* Philosophy and Other Nonsense
+  * [On the Use of Packages](On-the-Use-of-Packages)
+  * [Dyalog APL DOs and DON'Ts](Dyalog-APL-DOs-and-DON'Ts)
