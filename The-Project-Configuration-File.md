@@ -1,6 +1,4 @@
-AcreTools supports additional parameters in the acre project configuration file:
-
-1. **URL**: The URL of the project. For example "https://github.com/the-carlisle-group/AcreTools" 
+1. **URL**: The URL of the project. For example "https://github.com/the-carlisle-group/Dado" 
 
 1. **Group**: This defaults to the penultimate segment of the URL. 
 
@@ -16,7 +14,7 @@ AcreTools supports additional parameters in the acre project configuration file:
    
    * **Alias**: The name by which the API is referenced in the parent project. This defaults to `[name]`
 
-   * **Inject**: May be "none", "root", or "all" where _none_ indicates that no reference to the API is provided, "root" "indicates that a reference should be provided in the project root only, and "all" indicates that a reference should be provided in the root space and every subspace of the parent project. 
+   * **Inject**: May be 0, 1, or 2 where 0 indicates that no reference to the API is provided, 1 "indicates that a reference should be provided in the project root only, and 2 indicates that a reference should be provided in the root space and every subspace of the parent project. 
 
 1. **API**:  The namespace or names-space returning function that defines the project's API. It is the entry point for any parent application. If it is a namespace, then this space is the API. If it is a function name, then it must return a namespace.  If empty or undefined, then the project space is the API.  
 
