@@ -21,4 +21,4 @@
   * [Best Practices](AcreFlow-Best-Practices)
 * Philosophy and Other Nonsense
   * [On the Use of Packages](On-the-Use-of-Packages)
-  * [Dyalog APL DOs and DON'Ts](Dyalog-APL-DOs-and-DON'Ts)
+  * [On How Not to Code in Dyalog APL](How-Not-To-Code-In-Dyalog-APL)
