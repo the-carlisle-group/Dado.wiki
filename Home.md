@@ -1,4 +1,6 @@
-## About Dado
+## Dado
+
+> _**"Put your APL applications on a solid foundation"**_
 
 Dado is a collection of User Commands (and also an API accessible via `⎕SE.Dado`) that implements a development operations system for Dyalog APL.
 
