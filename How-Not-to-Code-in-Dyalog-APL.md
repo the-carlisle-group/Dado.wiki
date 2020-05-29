@@ -1,5 +1,3 @@
-OK, well just DON'Ts, but many if not most are thinly disguised DOs. 
-
 * [Don't use trad functions and control structures](#dontusetradfunctionsandcontrolstructures)
 * [Don't nest control structures](#don'tnestcontrolstructures)
 * [Don't mix code golf with control structures](#don'tmixcodegolfwithcontrolstructures)
