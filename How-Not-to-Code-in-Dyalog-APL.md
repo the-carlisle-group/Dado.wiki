@@ -108,7 +108,8 @@ You read that correctly. Carefully choose the name of your function, its argumen
 ## Don't use the result of `⎕DQ`
 Or of the `Wait` method. Use callbacks on your GUI objects. Do not exit `⎕DQ` and inspect the result and take action based it. If you do this, you will be unable to write automated GUI tests. If you need to run `⎕DQ` to make a form modal, it must be on the last line of the function, and the result thrown away. There should be a guard or a no-op in cover function that bypasses the `Wait` when running tests.  
 
-   
+## Don't write tests that look at the internals of your project
+Tests should be code that is useful as documentation for a user of the API. Tests should exercise the API, making sure results are appropriate given inputs. Tests should not test and expose internal architecture or data structures that are not exposed by the API.
 
 
 
