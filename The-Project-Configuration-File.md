@@ -24,6 +24,8 @@
 
 1. **OnBuild**: A callback function that is executed by the Build function, and thus the ReleaseNewVersion function which executes Build. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts. Note that there must be a callback assigned to on build, even if a trivial no-op, if you want to track and increment BuildIDs.
 
+1. **OnRelease**: A callback function that is executed by the ReleaseNewVersion function.  
+
 1. **OnApplicationStartup**: A callback function assigned to ⎕LX in the application workspace. 
 
 1. **Version**:  The version number. This parameter is set automatically by the ReleaseNewVersion function. It should not be manually modified.
