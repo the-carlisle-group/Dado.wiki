@@ -1,4 +1,4 @@
-* [Do not use trad functions and control structures](#donottusetradfunctionsandcontrolstructures)
+* [Do not use trad functions and control structures](##donottusetradfunctionsandcontrolstructures)
 * [Don't nest control structures](#don'tnestcontrolstructures)
 * [Don't mix code golf with control structures](#don'tmixcodegolfwithcontrolstructures)
 * [Don't nest parentheses](#don'tnestparentheses)
