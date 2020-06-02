@@ -1,4 +1,4 @@
-* [Don't use trad functions and control structures](#dontusetradfunctionsandcontrolstructures)
+* [Do not use trad functions and control structures](#donottusetradfunctionsandcontrolstructures)
 * [Don't nest control structures](#don'tnestcontrolstructures)
 * [Don't mix code golf with control structures](#don'tmixcodegolfwithcontrolstructures)
 * [Don't nest parentheses](#don'tnestparentheses)
@@ -21,7 +21,7 @@
 * [Don't use the result of ⎕DQ](#don'tusetheresultof⎕DQ)
 
 
-## Don't use trad functions and control structures
+## Do not use trad functions and control structures
 There is almost never a reason to use a trad function. 
 First, naming things is difficult (one of the hardest tasks in programming someone famous once said). Dfns name your arguments for you, and do not require you to name your result. That is three difficult decisions that are made for you, every time you write a function, by the wisdom of our ancestors. 
 
