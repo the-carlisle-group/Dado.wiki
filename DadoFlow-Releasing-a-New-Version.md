@@ -4,7 +4,7 @@ To release a new version, run the **ReleaseNewVersion** function with a right ar
   ReleaseNewVersion 'patch'
 ~~~
 
-The right argument may be 'major', 'minor', or 'patch'. You can also provide an empty argument, which will default to 'patch'.
+The right argument may be 'major', 'minor', or 'patch' or specific version number. You can also provide an empty argument, which will default to 'patch'. Providing a specific version number is useful when porting legacy applications - to start them off at a specific point, and may be used to increment the version more by more than one unit.
 
 This function will:
 
