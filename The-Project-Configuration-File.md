@@ -16,11 +16,14 @@
 
    * **Inject**: May be 0, 1, or 2 where 0 indicates that no reference to the API is provided, 1 "indicates that a reference should be provided in the project root only, and 2 indicates that a reference should be provided in the root space and every subspace of the parent project. 
 
+   * **Development**: Numeric 1 or 0. Specifies that the dependency is for development purposes only, and is not required to consume the parent package or be distributed with an application. Defaults to 0.
+
+
 1. **API**:  The namespace or names-space returning function that defines the project's API. It is the entry point for any parent application. If it is a namespace, then this space is the API. If it is a function name, then it must return a namespace.  If empty or undefined, then the project space is the API.  
 
-1. **DevelopementSpaces** A list of top level namespaces that are not needed for packages.
+1. **DevelopmentSpaces** A list of top level namespaces that are not needed for packages.
 
-1. **DevelopementFolders** A list of folders that are not needed for packages.
+1. **DevelopmentFolders** A list of folders that are not needed for packages.
 
 1. **OnBuild**: A callback function that is executed by the Build function, and thus the ReleaseNewVersion function which executes Build. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts. Note that there must be a callback assigned to on build, even if a trivial no-op, if you want to track and increment BuildIDs.
 
