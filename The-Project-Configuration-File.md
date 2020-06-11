@@ -4,6 +4,8 @@
 
 1. **Name**: This defaults to the last segment of the URL.
 
+1. **ProjectSpace**: The namespace to instantiate the project. 
+
 1. **Dependencies**: An array of objects defining dependent packages. URL and Version are required parameters, all others are optional:
 
    * **URL**: The URL of of the dependent project. For example: "https://github.com/the-carlisle-group/XL2APL" 
