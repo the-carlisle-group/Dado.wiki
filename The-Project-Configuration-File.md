@@ -37,7 +37,7 @@
 
 1. **MinimumDyalogVersion**:  The minimum Dyalog version required for the Project. Numeric (e.g. 18, 17.1, etc). If opening a project in an earlier interpreter than that specified by MinimumDyalogVersion, Dado will display a warning in the session. 
 
-1. **Dyalog**: Folder containing the Dyalog system files necessary for distributing an application. If this string has no slashes it is assumed to be a folder name under /Dado/Dyalog. It defaults to `Dyalog APL-64 17.0 Unicode`. This is also the interpreter that is used to create the application workspace.  
+1. **Dyalog**: Folder containing the Dyalog system files necessary for distributing an application. If this string has no slashes it is assumed to be a folder name under a sibling remote repository named 'DyalogSystem'. It defaults to the current Dyalog system directory. This is also the folder that contains the interpreter that is used to create the application workspace.  
 
 1. **Public**: numeric 1 or 0. The default is 0. This should be set to 1 if the project is a public project.
 This flag is used to track and increment build ids. Public projects look for sibling repository named **PublicBuildIDs**,
