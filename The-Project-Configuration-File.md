@@ -27,6 +27,9 @@
 
 1. **DevelopmentFolders** A list of folders that are not needed for packages.
 
+1. **OnSave** A callback function that is executed just before the application workspace is saved during the build process. This may be used to create OLE namespaces, set global variables, etc. This is specified relative to the 
+project namespace. 
+
 1. **OnBuild**: A callback function that is executed by the Build function, and thus the ReleaseNewVersion function which executes Build. This function usually builds additional release artifacts, and places them under /dist/ReleaseArtifacts. Note that there must be a callback assigned to on build, even if a trivial no-op, if you want to track and increment BuildIDs.
 
 1. **OnRelease**: A callback function that is executed by the ReleaseNewVersion function.  
