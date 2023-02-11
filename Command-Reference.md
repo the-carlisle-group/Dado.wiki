@@ -98,7 +98,7 @@ Runs any arbitrary Git command on the current project.
 
 `]Dado.RunTests`
 
-Runs the [Provanto](https://github.com/the-carlisle-group/Provanto)test framework.
+Runs the [Provanto](https://github.com/the-carlisle-group/Provanto) test framework.
 
 ## ShowBranches
 
