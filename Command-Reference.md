@@ -12,6 +12,7 @@ Most Dado commands operate on the **current** project. The current project is de
 * [RebaseFeatureBranch](#rebasefeaturebranch)
 * [RebaseContinue](#rebasecontinue)
 * [RunGitCommand](#rungitcommand)
+* [RunTests](#runtests)
 * [ShowBranches](#showcbranches)
 * [ShowChanges](#showchanges)
 * [ShowCommitSummary](#showcommitsummary)
@@ -93,6 +94,11 @@ Completes the rebase after resolving merge conflicts.
 
 Runs any arbitrary Git command on the current project.
 
+## RunTests
+
+`]Dado.RunTests`
+
+Runs the [Provanto](https://github.com/the-carlisle-group/Provanto)test framework.
 
 ## ShowBranches
 
