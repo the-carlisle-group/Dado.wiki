@@ -46,5 +46,9 @@ project namespace.
 This flag is used to track and increment build ids. Public projects look for sibling repository named **PublicBuildIDs**,
 while private repositories look for **PrivateBuildIDs**.    
 
+1. **BuildNamespace**: numeric 1 or 0. The default is 0. Set to 1 to include a single, standalone scripted namespace in the release artifacts. This is useful for distributing small utility projects that do not require additional assets or initialization.  
+
+
+
 
 
